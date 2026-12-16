@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=1440">
-<title>Konnikov · главная v63</title>
-<meta name="robots" content="noindex,nofollow">
+<html lang="ru"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=1440">
+<title>Konnikov · главная v56</title>
 <style>
 @font-face{font-family:IT;font-weight:100 900;src:url(fonts/InterTight.ttf)}
 @font-face{font-family:L;font-style:italic;font-weight:400 700;src:url(fonts/Lora-Italic.ttf)}
-:root{--ink:#1c1b19;--g:#E4E0D4;--g2:#F1EDE1;--mut:#6B6862;--ac:#243D92;--aci:#ffffff;--hr:45deg}
+:root{--acT:#243D92;--ink:#1c1b19;--g:#E4E0D4;--g2:#F1EDE1;--mut:#6B6862;--ac:#243D92;--aci:#ffffff;--hr:45deg}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1440px;margin:0 auto;font:400 17px/1.5 IT,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;background:#fff}
+body{width:100%;min-width:1200px;margin:0;font:400 17px/1.5 IT,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;background:#fff}
 a{color:inherit;text-decoration:none}
 em{font-family:L,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em}
 img{display:block}
@@ -161,7 +160,7 @@ a:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
 .fin12{background:var(--ac);color:var(--aci);padding:150px 56px 120px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
 .fin12 h2{font:500 104px/.95 IT;letter-spacing:-.045em}
 .fin12 p{font-size:19px;max-width:420px;margin-bottom:34px}
-.fin12 .go{display:inline-flex;align-items:center;height:64px;padding:0 34px;border-radius:99px;background:var(--aci);color:var(--ac);font:500 17px IT}
+.fin12 .go{display:inline-flex;align-items:center;height:64px;padding:0 34px;border-radius:99px;background:var(--aci);color:var(--acT);font:500 17px IT}
 .fin12 .tel{font:500 28px IT;letter-spacing:-.02em;margin-top:26px;display:block}
 
 
@@ -387,7 +386,7 @@ header nav{align-items:center}.hbtn{display:inline-flex;align-items:center;heigh
 .s4 img{object-position:50% 50%}
 .fband{height:860px}
 .fband .fsh{background:linear-gradient(90deg,rgba(26,19,16,.55),rgba(26,19,16,0) 55%),linear-gradient(0deg,#1a1310 0,rgba(26,19,16,.6) 22%,transparent 50%)}
-.fin12{--ac:#1a1310;--aci:#F1EDE1;background:#1a1310;color:#F1EDE1}
+.fin12{--ac:#1a1310;--acT:#1a1310;--aci:#F1EDE1;background:#1a1310;color:#F1EDE1}
 .fin12.f2{padding-top:40px}
 .fin12 .go{background:#F1EDE1;color:#1a1310}
 
@@ -676,35 +675,35 @@ header nav{align-items:center}.hbtn{display:inline-flex;align-items:center;heigh
 .s69 .ba .bb,.s69 .ba .baf{background-size:cover!important;background-position:50% 55%!important}
 .s69 .ba .bh{width:2px;background:var(--ac)}
 .s69 .ba .bh:after{background:var(--ac);color:var(--aci)}
-.s69 .tb button.on{background:var(--ac);color:var(--aci);border-color:var(--ac)}
+.s69 .tb button.on{background:var(--ac);color:var(--aci);border-color:var(--acT)}
 .s69 .tb button.on span{color:var(--aci);opacity:.7}
-.s69 .tb button:not(.on):hover,.s69 .carr button:hover{border-color:var(--ac);color:var(--ac)}
-.s3 .af b{border-color:var(--ac)!important}
-.s3 .f3 li.on .fn{color:var(--ac)}
-.plan5 li b:before{color:var(--ac)}
+.s69 .tb button:not(.on):hover,.s69 .carr button:hover{border-color:var(--acT);color:var(--acT)}
+.s3 .af b{border-color:var(--acT)!important}
+.s3 .f3 li.on .fn{color:var(--acT)}
+.plan5 li b:before{color:var(--acT)}
 .cb-pr i.d{background:var(--ac)}.cb-pr i.h{background:linear-gradient(90deg,var(--ac) 50%,#E4E0D4 0)}.cb-g .cb-n{background:var(--ac)}
 .s8 .dc:hover{background:var(--ac);color:var(--aci)}
 .s8 .dc:hover .dn,.s8 .dc:hover .dd{color:var(--aci);opacity:.8}
-.nt:hover{color:var(--ac)}.hero .nt:hover,.s4 .nt:hover{color:#E2B172}
+.nt:hover{color:var(--acT)}.hero .nt:hover,.s4 .nt:hover{color:#E2B172}
 /* ссылки в скобках */
 .brk{transition:color .3s;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;text-decoration:none}
 .brk .ar{display:inline-block;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .brk:hover{background-size:100% 1px;transition:color .3s,background-size .45s cubic-bezier(.2,.7,.2,1)}
 .brk:hover .ar{transform:translateX(5px)}
-.brk:not(.dk):hover{color:var(--ac)}
+.brk:not(.dk):hover{color:var(--acT)}
 /* кнопки */
 .hbtn,.book,.fbtn,.cta .pb.acc,.fill,.fin12 .go{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,filter .3s,background .3s,color .3s}
 .hbtn:hover,.book:hover,.fbtn:hover,.cta .pb.acc:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px var(--ac);filter:brightness(1.12)}
 .go5 .fill:hover,.s2 .fill:hover{background:var(--ac);color:var(--aci);transform:translateY(-2px)}
 .fin12 .go:hover,.fband .fill:hover,.hero .cta .fill:hover{transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(0,0,0,.5)}
-.p5c.brk:hover{color:var(--ac)}
+.p5c.brk:hover{color:var(--acT)}
 .s7 .who{margin-bottom:40px}.s7 blockquote{font-size:38px!important;line-height:1.18!important}
 /* ===== v45: команда ===== */
 .s7{padding:140px 0;background:#fff;overflow:hidden}
 .s7 .head{display:flex;justify-content:space-between;align-items:flex-end}
 .s7 .t7a{display:flex;gap:10px}
 .s7 .t7a button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(28,27,25,.16);background:transparent;font:500 18px IT;cursor:pointer;transition:border-color .3s,color .3s,background .3s}
-.s7 .t7a button:hover{border-color:var(--ac);color:var(--ac)}
+.s7 .t7a button:hover{border-color:var(--acT);color:var(--acT)}
 .s7 .tg7{margin-top:56px;height:640px;border-radius:16px;overflow:hidden}
 .s7 .tg7 img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.06);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
 .s7 .tg7.on img,.s7 .tg7.in img{transform:none}
@@ -726,25 +725,25 @@ header nav{align-items:center}.hbtn{display:inline-flex;align-items:center;heigh
 .s7 .tq .pb{margin-top:18px;font-size:15px}
 
 /* ===== v47: Нико в акценте ===== */
-.nk-dot{background:var(--ac)}.nk-dot:after{border-color:var(--ac)}
+.nk-dot{background:var(--ac)}.nk-dot:after{border-color:var(--acT)}
 .nk-av{background:var(--ac)}.nk-av .nk-dot{background:var(--aci)}.nk-av .nk-dot:after{border-color:var(--aci)}
 .nk-l{background:var(--ac);color:var(--aci);border:0;box-shadow:0 18px 40px -16px var(--ac)}
 .nk-l .nk-av{background:rgba(255,255,255,.16)}
 .nk-p{background:#F7F4EC;color:var(--ink);box-shadow:0 30px 80px -24px rgba(28,27,25,.35),inset 0 0 0 1px rgba(28,27,25,.06)}
 .nk-h{border-bottom-color:rgba(28,27,25,.08)}.nk-h small{color:var(--mut)}.nk-c{color:var(--mut)}
 .nk-m.u span{background:var(--ac);color:var(--aci)}
-.nk-m.n h4{color:var(--ink)}.nk-m.n p{color:#3d3a35}.nk-m.n a{color:var(--ac)}
-.nk-hi h4 em{color:var(--ac)}
+.nk-m.n h4{color:var(--ink)}.nk-m.n p{color:#3d3a35}.nk-m.n a{color:var(--acT)}
+.nk-hi h4 em{color:var(--acT)}
 .nk-s button{border-color:rgba(28,27,25,.15);color:var(--ink);background:#fff}
-.nk-s button:hover{border-color:var(--ac);color:var(--ac)}
+.nk-s button:hover{border-color:var(--acT);color:var(--acT)}
 .nk-think{background-image:linear-gradient(90deg,var(--ac) 55%,transparent 0)}
-.nk-f{background:#fff;border-color:rgba(28,27,25,.1)}.nk-f:focus-within{border-color:var(--ac)}
+.nk-f{background:#fff;border-color:rgba(28,27,25,.1)}.nk-f:focus-within{border-color:var(--acT)}
 .nk-f input{color:var(--ink)}.nk-f input::placeholder{color:#9a958a}
 .nk-f button{background:var(--ac);color:var(--aci)}
 .nk-fo{color:#9a958a}
-.nk-tq{color:var(--ac)}
+.nk-tq{color:var(--acT)}
 .nk-pop{background:#fff;color:var(--ink);box-shadow:0 20px 50px -20px rgba(28,27,25,.35);border:1px solid rgba(28,27,25,.06)}
-.nk-pop button{color:var(--ac)}
+.nk-pop button{color:var(--acT)}
 
 /* ===== v48: фильм-манифест ===== */
 .hero .ln{overflow:visible}
@@ -794,12 +793,12 @@ html{--acB:var(--ac);--aciB:var(--aci)}
 html:not(.orig) :is(.hbtn,.fbtn,.go5 .fill,.fband .fill,.fin12 .go){background:var(--acB)!important;color:var(--aciB)!important}
 html:not(.orig) :is(.go5 .fill,.fband .fill,.fin12 .go):hover{box-shadow:0 14px 28px -14px var(--acB)!important;filter:brightness(1.12)}
 html:not(.orig) .s2 .fill.fin{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(28,27,25,.25)}
-html:not(.orig) .s2 .fill.fin:hover{background:transparent!important;color:var(--ac)!important;box-shadow:inset 0 0 0 1px var(--ac)}
-html:not(.orig) .lbl:before{background:var(--ac)}
+html:not(.orig) .s2 .fill.fin:hover{background:transparent!important;color:var(--acT)!important;box-shadow:inset 0 0 0 1px var(--ac)}
+html:not(.orig) .lbl:before{background:var(--acT)}
 html:not(.orig) :is(.hero,.s4,.fband,.fin12) .lbl:before{background:currentColor}
 html:not(.orig) .rail li i b{background:var(--ac)}
-html:not(.orig) .s11 .vs.on .vd{background:var(--ac)!important;border-color:var(--ac)!important}
-html:not(.orig) .s8 .dn{color:var(--ac)}
+html:not(.orig) .s11 .vs.on .vd{background:var(--ac)!important;border-color:var(--acT)!important}
+html:not(.orig) .s8 .dn{color:var(--acT)}
 /* 3. ритм и сетка */
 html:not(.orig) :is(.s5,.s69,.s7,.s8,.s10,.s11){padding-top:150px}
 html:not(.orig) .s8 .de{display:none}
@@ -878,7 +877,7 @@ html:not(.o62) .s8 .dbk{right:20px!important;top:20px!important;background:var(-
 html:not(.o62) .s8 .db{display:block;padding:22px 24px 26px}
 html:not(.o62) .s8 .dd{max-height:none!important;opacity:1!important;margin-top:10px!important;color:var(--mut)!important;font-size:16px!important;max-width:none!important}
 html:not(.o62) .s8 .dc:hover{background:#fff!important;color:var(--ink)!important}
-html:not(.o62) .s8 .dc:hover .dn{color:var(--ac)!important;opacity:1!important}
+html:not(.o62) .s8 .dc:hover .dn{color:var(--acT)!important;opacity:1!important}
 html:not(.o62) .s8 .dc b{margin-top:6px!important}
 
 /* сравнение */
@@ -952,6 +951,433 @@ html[data-s11="2"] .v11-2{display:block}
 .v11-3.in .lf:nth-of-type(2){transition-delay:.08s}.v11-3.in .lf:nth-of-type(3){transition-delay:.16s}.v11-3.in .lf:nth-of-type(4){transition-delay:.24s}
 @media (prefers-reduced-motion:reduce){.ppx,.v11-3 .lf{opacity:1!important;transform:none!important;transition:none!important}}
 
+
+/* ===== v64: первый экран-манифест ===== */
+.hero .hk{position:absolute;left:56px;top:400px;z-index:5;margin:0;font:500 15px IT;color:rgba(255,255,255,.72);letter-spacing:0;display:flex;gap:8px;align-items:center}
+.hero .hk:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.hero .mf{top:446px;width:860px;height:140px}
+.hero .ph,.hero .ph.sm{font:500 56px/1.04 IT;letter-spacing:-.04em}
+.hero .ph em,.hero .ph.sm em{font:italic 400 60px/1.04 L,Georgia,serif;letter-spacing:-.02em}
+.hero .hsub{top:612px;max-width:470px}
+.hero .hsub p{font:400 18px/1.5 IT}
+.hero .hprog{top:auto;bottom:56px}
+
+/* ===== v64: 03 Наш подход ===== */
+.ap{padding:140px 56px;background:#fff;position:relative}
+.aph{display:grid;grid-template-columns:calc((100% - 264px)/12*3 + 48px) 1fr;gap:24px;align-items:start;margin-bottom:72px}
+.aph .lbl{margin-top:14px}
+.aph h2{margin:0;font:500 64px/1.02 IT;letter-spacing:-.045em}
+.aph h2 em{font:inherit;font-style:normal;color:var(--mut)}
+.apv{display:none}
+html[data-ap="1"] .apv1,html[data-ap="2"] .apv2,html[data-ap="3"] .apv3{display:block}
+.ap a{color:inherit;text-decoration:none}
+
+/* 1 — оглавление */
+.a1{list-style:none;margin:0;padding:0;position:relative;z-index:2}
+.a1 li{border-top:1px solid rgba(28,27,25,.14)}
+.a1 li:last-child{border-bottom:1px solid rgba(28,27,25,.14)}
+.a1 a{display:grid;grid-template-columns:calc((100% - 264px)/12*3 + 48px) calc((100% - 264px)/12*5 + 96px) 1fr 56px;gap:24px;align-items:center;padding:38px 0;position:relative}
+.a1 a:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.a1 .n{font:500 15px IT;color:var(--mut)}
+.a1 b{font:500 44px/1.05 IT;letter-spacing:-.035em;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.a1 p{margin:0;font:400 18px/1.5 IT;color:var(--ink);max-width:420px}
+.a1 .go{justify-self:end;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(28,27,25,.2);font:500 20px IT;overflow:hidden;transition:background .4s,color .4s,box-shadow .4s}
+.a1 .go i{font-style:normal;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.a1 li{transition:opacity .5s}
+.a1:hover li{opacity:.32}.a1:hover li:hover{opacity:1}
+.a1 li:hover b{transform:translateX(14px)}
+.a1 li:hover a:after{transform:scaleX(1)}
+.a1 li:hover .go{background:var(--ac);color:var(--aci);box-shadow:none}
+.a1 li:hover .go i{transform:rotate(-45deg)}
+.a1f{position:absolute;left:calc((100% - 264px)/12*3 + 48px - 260px);top:0;width:236px;height:300px;border-radius:12px;overflow:hidden;pointer-events:none;z-index:3;
+  opacity:0;transform:translate3d(0,0,0) scale(.85);transition:opacity .4s,scale .5s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.a1f.on{opacity:1;scale:1}
+.a1f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity .5s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.a1f img.on{opacity:1;transform:none}
+.apv1{position:relative}
+.a1 li{opacity:0;transform:translateY(24px)}
+.apv1.in .a1 li{opacity:1;transform:none;transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.apv1.in .a1 li:nth-child(2){transition-delay:.08s}.apv1.in .a1 li:nth-child(3){transition-delay:.16s}.apv1.in .a1 li:nth-child(4){transition-delay:.24s}
+.apv1.in .a1:hover li{opacity:.32;transition-delay:0s}.apv1.in .a1:hover li:hover{opacity:1}
+
+/* 2 — шторки */
+.a2{display:flex;gap:12px;height:620px}
+.a2p{position:relative;flex:1 1 0;border-radius:12px;overflow:hidden;background:#1a1310;color:#fff;transition:flex-grow 1s cubic-bezier(.65,0,.25,1)}
+.a2p.on{flex-grow:3.4}
+.a2p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:brightness(.62) saturate(.9);transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter 1s}
+.a2p.on img{transform:none;filter:brightness(.88)}
+.a2p:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,14,10,.72) 0,rgba(20,14,10,0) 55%);pointer-events:none}
+.a2p .n{position:absolute;left:28px;top:26px;z-index:2;font:500 15px IT;color:rgba(255,255,255,.8)}
+.a2t{position:absolute;left:28px;right:28px;bottom:28px;z-index:2}
+.a2t b{display:block;font:500 30px/1.08 IT;letter-spacing:-.03em;max-width:420px;transition:font-size .8s cubic-bezier(.65,0,.25,1)}
+.a2t b{font-size:44px}
+.a2t p,.a2t .mr{display:block;max-width:420px;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.a2t p{margin:16px 0 0;font:400 18px/1.5 IT;color:rgba(255,255,255,.88)}
+.a2t .mr{margin-top:22px;font:500 16px IT}
+.a2p.on .a2t p,.a2p.on .a2t .mr{opacity:1;transform:none;transition-delay:.45s}
+.a2t .k{position:absolute;left:0;bottom:0;font:500 22px/1.1 IT;letter-spacing:-.02em;transition:opacity .4s}
+.a2p.on .a2t .k{opacity:0}
+.a2p:not(.on) .a2t b{opacity:0;position:absolute;bottom:0;width:420px}
+.a2t b{transition:opacity .5s .35s}.a2p:not(.on) .a2t b{transition:opacity .2s}
+.ap a,.ap a:hover{color:inherit!important}.ap .a2p,.ap .a2p:hover{color:#fff!important}
+.a3l .mr{color:var(--acT)!important}
+.a2 .a2p{opacity:0;transform:translateY(30px)}
+.apv2.in .a2p{opacity:1;transform:none;transition:opacity .8s,transform 1s cubic-bezier(.2,.7,.2,1),flex-grow 1s cubic-bezier(.65,0,.25,1)}
+.apv2.in .a2p:nth-child(2){transition-delay:.08s,.08s,0s}.apv2.in .a2p:nth-child(3){transition-delay:.16s,.16s,0s}.apv2.in .a2p:nth-child(4){transition-delay:.24s,.24s,0s}
+
+/* 3 — сцена */
+.a3{height:340vh;position:relative}
+.a3s{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:calc((100% - 264px)/12*5 + 96px) 1fr;gap:24px;align-items:center}
+.a3p{position:relative;height:min(78vh,700px);border-radius:12px;overflow:hidden;background:#1a1310}
+.a3p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transform:scale(1.15);transition:clip-path 1.1s cubic-bezier(.65,0,.25,1),transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.a3p img.on{clip-path:inset(0 0 0 0);transform:none}
+.a3p img.was{clip-path:inset(0 0 0 0);transform:scale(1.04)}
+.a3c{position:absolute;left:24px;bottom:22px;z-index:2;font:500 15px IT;color:#fff}
+.a3l{list-style:none;margin:0;padding:0 0 0 calc((100% - 168px)/7 + 24px)}
+.a3l li{padding:18px 0}
+.a3l b{display:block;font:500 48px/1.04 IT;letter-spacing:-.04em;color:#cfc9bd;transition:color .6s}
+.a3l li.on b{color:var(--ink)}
+.a3d{display:grid;grid-template-rows:0fr;transition:grid-template-rows .8s cubic-bezier(.65,0,.25,1)}
+.a3d>*{overflow:hidden}
+.a3d{grid-template-rows:0fr}
+.a3l li.on .a3d{grid-template-rows:1fr}
+.a3d p{margin:0;padding-top:16px;font:400 18px/1.5 IT;max-width:440px;opacity:0;transition:opacity .5s}
+.a3d .mr{display:block;padding-top:14px;font:500 16px IT;color:var(--acT);opacity:0;transition:opacity .5s}
+.a3l li.on .a3d p,.a3l li.on .a3d .mr{opacity:1;transition-delay:.35s}
+.a3d{grid-template-rows:0fr}.a3d>div{min-height:0}
+@media (prefers-reduced-motion:reduce){.a1 li,.a2 .a2p{opacity:1!important;transform:none!important}.a1f{display:none}.a2p,.a2p img,.a3p img{transition:none!important}}
+
+
+/* ===== v65: акцент ===== */
+.cmp button[data-ac]{display:inline-flex;align-items:center;gap:7px;padding:0 12px 0 8px}
+.plsw{display:none!important}
+.cmp{bottom:16px!important}
+.cmp button[data-ac] i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+
+
+/* ===== v66: структура V3 ===== */
+.s3 .q6{margin-top:36px;font:italic 400 28px/1.3 L,Georgia,serif;letter-spacing:-.01em;color:var(--ink);max-width:460px}
+.plan5 ul.q5{grid-template-columns:1fr 1fr!important;gap:18px 24px!important}
+.plan5 ul.q5 li{display:block}
+.plan5 ul.q5 li b{font-size:18px}
+.plan5 ul.q5 li b:before{content:attr(data-en);display:block;font:500 12px IT;color:var(--acT);margin:0 0 4px;letter-spacing:0}
+.plan5 ul.q5 li span{display:block;margin-top:4px;font-size:14px!important;line-height:1.4}
+.s11 .l10{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;max-width:none}
+.s11 .l10 .lead{margin:0;max-width:none}
+.s11 .l10 .pb{grid-column:2;justify-self:start}
+.fband .fbh{font-size:80px!important;line-height:.98!important;letter-spacing:-.045em;left:56px!important;bottom:56px!important}
+.fband .fbh em{font-size:84px!important;line-height:.98!important}
+.fin12 .h12{margin:24px 0 0;font:500 84px/.98 IT!important;letter-spacing:-.045em}
+.fin12.f2 p{margin-top:28px!important}
+.fin12 .adr{margin-top:40px;display:grid;gap:10px;font:400 17px/1.45 IT;color:rgba(241,237,225,.75)}
+.fin12 .adr b{display:block;font:500 19px IT;color:#F1EDE1}
+.fin12 .adr a{color:#F1EDE1;text-decoration:none;margin-top:8px}
+.fin12 .ff label span i{font-style:normal;opacity:.55}
+/* журнал */
+.jrn{padding:140px 56px;background:#F1EDE1}
+.jrn .aph h2{margin:0}
+.jrn .jl{margin:24px 0 0;font:400 18px/1.5 IT;max-width:560px}
+.jg{display:grid;grid-template-columns:calc((100% - 264px)/12*7 + 144px) 1fr;grid-template-rows:auto auto;gap:24px}
+.jc{display:grid;color:inherit;text-decoration:none;background:#fff;border-radius:12px;overflow:hidden}
+.jc1{grid-row:span 2;grid-template-rows:1fr auto}
+.jc2,.jc3{grid-template-columns:200px 1fr}
+.ji{display:block;overflow:hidden;position:relative;min-height:220px}
+.jc1 .ji{min-height:420px}
+.ji img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.jc:hover .ji img{transform:scale(1.05)}
+.jt{display:flex;flex-direction:column;gap:12px;padding:28px 28px 30px}
+.ja{font:500 14px IT;color:var(--mut)}
+.jt b{font:500 28px/1.12 IT;letter-spacing:-.03em}
+.jc1 .jt b{font-size:40px}
+.jt p{margin:0;font:400 16px/1.5 IT;color:var(--ink);max-width:520px}
+.jr{margin-top:auto;padding-top:8px;font:500 15px IT;color:var(--acT)}
+.jall{display:inline-block;margin-top:40px;color:var(--ink);text-decoration:none}
+
+
+/* ===== v68: 02 компактный ===== */
+.s2#essence{padding:0}
+.s2 .ab-p .abo,.s2 .ab-p .abr{display:none}
+html[data-es="o"] .s2 .ab-p .abt,html[data-es="p"] .s2 .ab-p .abt{display:none}
+html[data-es="o"] .s2 .ab-p{overflow:visible;border-radius:0}
+html[data-es="o"] .s2 .ab-p .abo{display:block;position:relative;width:100%;height:100%}
+.abo>img{position:absolute;left:50%;bottom:0;height:100%;width:auto!important;object-fit:contain!important;transform:translateX(-50%);z-index:2;
+ -webkit-mask-image:linear-gradient(0deg,transparent 0,#000 22%);mask-image:linear-gradient(0deg,transparent 0,#000 22%)}
+.mo{position:absolute;left:-10px;top:110px;width:260px;height:130px;overflow:visible;fill:none;z-index:1}
+.mo-f{z-index:3;-webkit-mask-image:linear-gradient(0deg,#000 50%,transparent 50%);mask-image:linear-gradient(0deg,#000 50%,transparent 50%)}
+.mo ellipse{stroke:var(--acT);stroke-width:1.3;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s cubic-bezier(.3,.6,.2,1)}
+.mo .m2{stroke:rgba(28,27,25,.3);stroke-width:1;transition-delay:.3s}
+.abo.in .mo ellipse{stroke-dashoffset:0}
+.md{position:absolute;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 3px #fff;opacity:0;transition:opacity .8s 1.2s}
+.abo.in .md{opacity:1}
+html[data-es="p"] .s2 .ab-p .abr{display:block;width:100%;height:100%;clip-path:inset(0 42% 0 42% round 12px);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1)}
+.abr img{transform:scale(1.25);transition:transform 2s cubic-bezier(.3,.6,.2,1);object-position:50% 30%}
+.abr.in{clip-path:inset(0 0 0 0 round 12px)!important}.abr.in img{transform:none}
+@media (prefers-reduced-motion:reduce){.mo ellipse{transition:none;stroke-dashoffset:0}.md{transition:none}.abr,.abr img{transition:none}}
+
+/* ===== v69: список подхода ===== */
+html[data-ap="6"] .apv6{display:block}
+html[data-ap="6"] .ap{padding-bottom:140px}
+.a6{list-style:none;margin:0 0 0 calc((100% - 264px)/12*3 + 72px);padding:0;border-top:1px solid rgba(28,27,25,.14)}
+.a6 a{display:grid;grid-template-columns:72px 1fr 1fr 40px;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid rgba(28,27,25,.14);color:inherit!important;text-decoration:none}
+.a6 .n{font:500 15px IT;color:var(--mut)}
+.a6 b{font:500 32px/1.1 IT;letter-spacing:-.03em}
+.a6 p{margin:0;font:400 17px/1.5 IT;max-width:440px}
+.a6 .go{font:400 22px IT;color:var(--mut);transition:transform .3s,color .3s;justify-self:end}
+.a6 a:hover .go{transform:translateX(6px);color:var(--acT)}
+/* ===== v69: фоны — белый, бежевый только «Направления» и 09 ===== */
+.s3,.s69,.jrn,html .s11{background:#fff!important}
+.s5{background:var(--g)!important}
+.s3 .side,.s69 .kx,.s69 .qc:not(.dk),.jrn .jc{background:var(--g2)!important}
+
+/* ===== v70 ===== */
+.plan5{grid-template-columns:1fr!important}
+.s5 .pc .pi img{object-fit:cover}
+.s5 .pc h3{font-size:44px!important}
+.xg{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:64px}
+.xc b{display:block;margin-top:22px;font:500 24px/1.15 IT;letter-spacing:-.02em}
+.xc p{margin:10px 0 0;font:400 16px/1.5 IT;color:var(--mut);max-width:320px}
+.xi{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--g2);position:relative}
+.xi img{width:100%;height:100%;object-fit:cover;display:block}
+.xph .xpl{position:absolute;inset:0;padding:0;background:var(--g2)!important;display:block;border-radius:0}
+.xph .ph5{position:absolute;left:50%;top:13%;bottom:0;width:212px;transform:translateX(-50%);min-height:0}
+.xph .ph5s{transform:none!important}
+.xph .ph5i{transform:scale(.582)}
+/* ===== v71 ===== */
+.und{padding:140px 56px;background:#fff}
+.und .aph{margin-bottom:56px}
+.und-l{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px;max-width:1000px}
+.und-l p{margin:0;font:400 18px/1.55 IT}
+.und-l p+p{color:var(--mut)}
+.und-p{height:600px;border-radius:16px;overflow:hidden}
+.und-p img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.und-g{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.und-g li{border-top:1px solid rgba(28,27,25,.16);padding-top:22px}
+.und-g .n,.ib-g .n,.lt-r .n{font:500 15px IT;color:var(--mut)}
+.und-g b{display:block;margin-top:14px;font:500 24px/1.15 IT;letter-spacing:-.02em}
+.und-g p{margin:12px 0 0;font:400 16px/1.5 IT;color:var(--mut)}
+.und-a{display:inline-block;margin-top:44px;color:var(--ink)}
+.s3 .ind-b{display:none}
+html[data-ind="b"] .s3 .ind-a{display:none}
+html[data-ind="b"] .s3 .ind-b{display:block}
+.ind-b{padding:0 56px}
+.ib-h{display:grid;grid-template-columns:calc((100% - 264px)/12*3 + 48px) 1fr;gap:24px;align-items:start}
+.s3 .ind-b .lbl{margin-top:14px!important;position:static!important}
+.s3 .ind-b h2{margin:0!important}
+.ib-h .lbl{margin-top:14px}
+.ib-h p{margin:28px 0 0;font:400 18px/1.55 IT;max-width:640px}
+.ib-g{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ib-g li{background:var(--g2);border-radius:14px;padding:26px 26px 30px;min-height:220px;display:flex;flex-direction:column}
+.s3 .ib-g b{margin-top:auto!important;font:500 30px/1.1 IT!important;letter-spacing:-.03em}
+.ib-g p{margin:12px 0 0;font:400 15px/1.5 IT;color:var(--mut)}
+.s3 .ib-q{margin:72px 0 0!important;text-align:center!important;width:100%;max-width:none!important;font:italic 400 44px/1.2 L,Georgia,serif;letter-spacing:-.01em}
+.l5{grid-template-columns:1fr!important}
+.l5 .lead5{max-width:640px}
+.l5a{display:inline-block;margin-top:20px;color:var(--ink)}
+.lt{background:#fff;padding:140px 56px}
+.lt-w{display:grid;grid-template-columns:calc((100% - 264px)/12*5 + 96px) 1fr;gap:24px;align-items:start}
+.lt-l{position:sticky;top:120px}
+.lt h2{margin:28px 0 0;font:500 64px/1.02 IT;letter-spacing:-.045em}
+.lt h2 em{font:inherit;color:var(--mut);font-style:normal}
+.lt-p{margin:32px 0 0;font:400 18px/1.55 IT;max-width:520px}
+.lt-q{margin:40px 0 0;font:italic 400 30px/1.25 L,Georgia,serif;max-width:460px}
+.lt-r{list-style:none;margin:0;padding:0 0 0 calc((100% - 264px)/12*1);display:flex;flex-direction:column;gap:56px}
+.lt-r li{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:end}
+.lt-i{display:block;aspect-ratio:4/3;border-radius:14px;overflow:hidden}
+.lt-i img{width:100%;height:100%;object-fit:cover;display:block}
+.lt-r b{display:block;margin-top:14px;font:500 28px/1.1 IT;letter-spacing:-.03em}
+.lt-r p{margin:12px 0 0;font:400 17px/1.5 IT;color:var(--mut)}
+/* ===== v72 ===== */
+.und{padding:140px 56px;background:#fff}
+.und-w{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.und-ph{height:760px;border-radius:16px;overflow:hidden;clip-path:inset(18% 0 0 0 round 16px);transition:clip-path 1.4s cubic-bezier(.6,0,.2,1)}
+.und-ph img{width:100%;height:100%;object-fit:cover;object-position:78% 50%;display:block;transform:scale(1.12);transition:transform 2s cubic-bezier(.3,.6,.2,1)}
+.und.in .und-ph{clip-path:inset(0 0 0 0 round 16px)}.und.in .und-ph img{transform:none}
+.und h2{margin:28px 0 0;font:500 72px/1 IT;letter-spacing:-.045em}
+.und h2 em{font:inherit;font-style:normal;color:var(--mut)}
+.und-t>p{margin:32px 0 0;font:400 18px/1.55 IT;max-width:520px}
+.und-k{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 28px;max-width:600px}
+.und-k li{position:relative;padding-top:18px;opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.und-k li:before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(28,27,25,.18);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.6,0,.2,1)}
+.und-k .n{font:500 14px IT;color:var(--acT)}
+.und-k b{display:block;margin-top:8px;font:500 21px/1.15 IT;letter-spacing:-.02em}
+.und-k small{display:block;margin-top:6px;font:400 15px/1.45 IT;color:var(--mut)}
+.und.in .und-k li{opacity:1;transform:none}.und.in .und-k li:before{transform:none}
+.und.in .und-k li:nth-child(2),.und.in .und-k li:nth-child(2):before{transition-delay:.15s}
+.und.in .und-k li:nth-child(3),.und.in .und-k li:nth-child(3):before{transition-delay:.3s}
+.und.in .und-k li:nth-child(4),.und.in .und-k li:nth-child(4):before{transition-delay:.45s}
+.und-a{display:inline-block;margin-top:44px;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.und-ph,.und-ph img,.und-k li,.und-k li:before{transition:none}}
+
+/* направления: мелкие карточки, 4 колонки, пустые клетки */
+html:not(.o62) body .s8 .dgrid2{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+html:not(.o62) body .s8 .de{display:block!important}
+html:not(.o62) body .s8 .dc{height:auto!important;aspect-ratio:1/.92;padding:22px!important;display:flex!important;flex-direction:column!important;justify-content:space-between!important;background:#fff!important;color:var(--ink)!important;border-radius:16px}
+html:not(.o62) body .s8 .dc:before{content:"( + )";position:absolute;right:22px;top:20px;font:500 17px IT;transition:transform .4s}
+html:not(.o62) body .s8 .dc:hover:before{content:"( → )"}
+html:not(.o62) body .s8 .dt{display:block!important;aspect-ratio:auto!important;width:104px;height:104px;border-radius:12px;overflow:hidden}
+html:not(.o62) body .s8 .dt img{width:104px!important;height:104px!important;border-radius:12px!important;object-fit:cover}
+html:not(.o62) body .s8 .dbk{display:none!important}
+html:not(.o62) body .s8 .db{padding:0!important}
+html:not(.o62) body .s8 .dn{color:var(--mut)!important}
+html:not(.o62) body .s8 .dc b{font:500 30px/1.05 IT!important;letter-spacing:-.035em;margin-top:6px!important}
+html:not(.o62) body .s8 .dd{max-height:0!important;opacity:0!important;margin-top:0!important;font-size:15px!important;transition:max-height .5s,opacity .4s,margin .5s}
+html:not(.o62) body .s8 .dc:hover .dd{max-height:80px!important;opacity:1!important;margin-top:8px!important}
+html:not(.o62) body .s8 .dc{transition:background .45s,color .45s!important}
+html:not(.o62) body .s8 .dc:hover{background:var(--ac)!important;color:var(--aci)!important}
+html:not(.o62) body .s8 .dc:hover .dn,html:not(.o62) body .s8 .dc:hover .dd{color:var(--aci)!important;opacity:.8}
+/* ===== v74: путь пациента ===== */
+.jold{display:none}html[data-j="s"] .jold{display:block}html[data-j="s"] .jx{display:none}
+.jx{margin-top:56px}
+.jnav{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.jn{all:unset;cursor:pointer;position:relative;background:var(--g2);border-radius:14px;padding:20px 22px 24px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;transition:background .4s,color .4s}
+.jn .n{font:500 14px IT;color:var(--mut)}
+.jn b{font:500 20px/1.15 IT;letter-spacing:-.02em;margin-top:18px}
+.jn:hover{background:#fff}
+.jn.on{background:var(--ac);color:var(--aci)}.jn.on .n{color:var(--aci);opacity:.75}
+.jn:not(:last-child) i{position:absolute;right:-9px;top:50%;width:8px;height:1px;background:rgba(28,27,25,.25)}
+.jpan{position:relative;margin-top:10px;background:var(--g2);border-radius:16px;overflow:hidden;height:520px}
+.jp{position:absolute;inset:0;display:grid;grid-template-columns:1.1fr 1fr;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.jp.on{opacity:1;visibility:visible}
+.jpi{overflow:hidden}.jpi img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.05);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.jp.on .jpi img{transform:none}
+.jpt{padding:44px 48px;display:flex;flex-direction:column}
+.jpt .n{font:500 14px IT;color:var(--acT)}
+.jpt h3{margin:18px 0 0;font:500 40px/1.05 IT;letter-spacing:-.035em}
+.jpt .ps{margin:10px 0 0;font:italic 400 19px L,Georgia,serif;color:var(--mut)}
+.jpt dl{margin:auto 0 0;display:flex;flex-direction:column}
+.jpt dl div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:14px 0;border-top:1px solid rgba(28,27,25,.12)}
+.jpt dt{font:500 14px IT;color:var(--mut)}.jpt dd{margin:0;font:400 16px/1.45 IT}
+.jlinks{margin-top:10px;display:grid;grid-template-columns:repeat(3,1fr) 1.25fr;gap:10px}
+.jlinks>a{position:relative;background:#fff;border-radius:14px;padding:20px 22px 22px;min-height:120px;color:var(--ink)!important;text-decoration:none;display:flex;flex-direction:column;transition:background .4s,color .4s}
+.jlinks>a span{font:500 14px IT;color:var(--mut)}
+.jlinks>a b{margin-top:auto;font:500 19px/1.2 IT;letter-spacing:-.01em;padding-right:28px}
+.jlinks>a i{position:absolute;right:22px;bottom:22px;font:400 20px IT;font-style:normal;transition:transform .3s}
+.jlinks>a:hover{background:var(--ac);color:var(--aci)!important}.jlinks>a:hover span{color:var(--aci);opacity:.75}.jlinks>a:hover i{transform:translateX(4px)}
+.jcta{background:var(--ink);color:#fff;border-radius:14px;padding:20px 22px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.jcta p{margin:0;font:400 16px/1.45 IT;color:rgba(255,255,255,.8)}
+.jcta .fill{align-self:flex-start;background:var(--ac)!important;color:var(--aci)!important;padding:14px 22px;border-radius:99px;text-decoration:none;font:500 16px IT}
+/* ===== v75: команда лентой ===== */
+html[data-j="s"] .go5{display:none}html[data-j="s"] .jlinks{margin-top:56px}
+
+html:not(.o62) body .s7 .tg7{height:440px!important;margin-top:48px!important}
+html:not(.o62) body .s7 .tg7 img{object-position:50% 38%}
+html:not(.o62) body .s7 .tl{display:flex!important;gap:16px!important;overflow-x:auto!important;scroll-snap-type:x mandatory;cursor:grab!important;margin:16px 0 0!important;padding:0!important;scroll-behavior:smooth}
+html:not(.o62) body .s7 .tc{flex:none;width:calc((100% - 48px)/4)!important}
+html:not(.o62) body .s7 .to{width:calc((100% - 48px)/2 + 16px)!important;grid-template-columns:1fr 1fr!important;gap:0!important}
+html:not(.o62) body .s7 .tp{aspect-ratio:4/4.6}
+html:not(.o62) body .s7 .tq{padding:26px 28px!important}
+html:not(.o62) body .s7 .tq blockquote{font-size:22px!important}
+.s7 .head{align-items:flex-end}
+.tnav{display:flex;gap:10px}
+.tar{all:unset;cursor:pointer;width:56px;height:56px;border-radius:50%;border:1px solid rgba(28,27,25,.2);display:grid;place-items:center;font:400 20px IT;transition:background .3s,color .3s,border-color .3s,opacity .3s}
+.tar:hover{background:var(--ac);color:var(--aci);border-color:var(--ac)}
+.tar.off{opacity:.3;pointer-events:none}
+.tall{margin-top:28px;display:flex;justify-content:space-between;align-items:center}
+.tall .fill{background:var(--ac)!important;color:var(--aci)!important;padding:16px 28px;border-radius:99px;text-decoration:none;font:500 16px IT}
+/* ===== v76: блоки по высоте экрана ===== */
+html body .hero{height:100vh!important;min-height:600px!important;max-height:1000px}
+html body .s4{height:100vh!important;min-height:600px!important;max-height:1000px}
+html body .fband{height:92vh!important;min-height:560px!important;max-height:960px}
+html body .und-w{height:auto!important}
+html body .und-ph{height:min(760px,calc(100vh - 120px))!important;align-self:center}
+html body .s69 .cp{height:min(700px,calc(100vh - 160px))!important}
+html body .s5 .pc{height:min(620px,calc(100vh - 250px))!important;min-height:440px}
+html body .s5 .pi{height:auto!important}
+/* ===== v77: после лечения как «Забота» ===== */
+.lt2{background:#fff}
+.lt2 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
+.lt2 .xg{grid-template-columns:repeat(3,1fr)}
+.lt2 .xi{aspect-ratio:4/3.3}
+.lt2-q{margin:0;max-width:340px;font:italic 400 26px/1.2 L,Georgia,serif;letter-spacing:-.01em;color:var(--ink)}
+html body .fband img{object-position:72% 15%!important}
+/* ===== v80: 06 компактно ===== */
+html body section.s3.s3{padding-top:96px!important;padding-bottom:96px!important}
+html body .s3 .ind-a .side{padding:36px 40px!important;justify-content:space-between}
+html body .s3 .ind-a .side h2{font-size:46px!important;line-height:1.02!important;margin-top:20px!important}
+html body .s3 .ind-a .side>div>p{font-size:16px!important;line-height:1.5!important;margin-top:18px!important}
+html body .s3 .ind-a .fh3{margin-top:0!important}
+html body .s3 .ind-a .side>div+div{margin-top:28px!important}
+html body .s3 .ind-a .f3 li{padding:12px 0!important}
+html body .s3 .ind-a .f3 li b{font-size:19px!important}
+html body .s3 .ind-a .f3 li .fd{font-size:14px!important;line-height:1.4!important}
+html body .s3 .ind-a .q6{display:none!important}
+html body .s3 .ind-a .photo{min-height:0!important;height:auto!important}
+html body .jlinks>a.jgo{background:var(--ac);color:var(--aci)!important}html body .jlinks>a.jgo span{color:var(--aci);opacity:.75}html body .jlinks>a.jgo:hover{filter:brightness(1.12)}
+/* ===== v83: личный кабинет ===== */
+.xph .ph5i.lk{padding:16px 22px 40px;font-family:IT;background:#F7F4EC}
+.lk-sb{display:flex;justify-content:space-between;align-items:center;padding:0 8px;font:600 14px IT}
+.lk-sb{height:20px}.lk-sb strong{font:600 14px IT}.lk-ic{display:flex;align-items:flex-end;gap:2px;height:12px}.lk-ic>span{display:block;width:3px;background:#1c1b19;border-radius:1px}
+.lk-ic .q1{height:4px}.lk-ic .q2{height:6px}.lk-ic .q3{height:8px}.lk-ic .q4{height:10px}
+.lk-ic>.bt{width:22px;height:11px;background:none;border:1.5px solid #1c1b19;border-radius:3px;margin-left:6px;box-shadow:inset 15px 0 0 #1c1b19;box-sizing:border-box}
+.lk-top{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.lk-top img{height:15px;width:auto;display:block}
+.lk-av{width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--aci);display:grid;place-items:center;font:500 14px IT}
+.lk-hi{font:500 26px/1.1 IT;letter-spacing:-.03em;margin:22px 0 16px}
+.lk-l{font:400 13px IT;color:#8d877c}
+.lk-v{background:#fff;border-radius:20px;padding:16px 18px}
+.lk-v b{display:block;font:500 22px/1.15 IT;letter-spacing:-.02em;margin-top:8px}
+.lk-v small{display:block;font:400 13px IT;color:#8d877c;margin-top:4px}
+.lk-bt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.lk-bt span{border:1px solid #E4E0D4;border-radius:12px;padding:9px 0;text-align:center;font:500 13px IT}
+.lk-bt .on{background:var(--ac);border-color:var(--ac);color:var(--aci)}
+.lk-e{background:#fff;border-radius:20px;padding:16px 18px;margin-top:10px}
+.lk-r{display:flex;justify-content:space-between}
+.lk-e b{display:block;font:500 20px IT;letter-spacing:-.02em;margin-top:8px}
+.lk-pr{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:12px}
+.lk-pr i{height:4px;border-radius:2px;background:#E4E0D4}.lk-pr i.d{background:var(--ac)}.lk-pr i.h{background:linear-gradient(90deg,var(--ac) 50%,#E4E0D4 0)}
+.lk-row{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin-top:10px;font:500 15px IT}
+.lk-row em{font:500 12px IT;font-style:normal;background:var(--ac);color:var(--aci);border-radius:10px;padding:2px 8px}
+.lk-row em.ar{background:none;color:#8d877c;font-size:20px;padding:0}
+.xph .ph5{top:9%!important}
+/* финальная полоса */
+html body .fband .fbh{font-size:56px!important;line-height:1.02!important}
+html body .fband .fbh em{font-size:60px!important}
+html body .fband img{object-position:70% 30%!important}
+html body .jrn .aph{grid-template-columns:1fr!important;margin-bottom:56px}
+html body section.jrn{padding-top:24px!important}
+html body .s10:not(.lt2) .xg{grid-template-columns:repeat(3,1fr)!important}
+html body .s10:not(.lt2) .xi{aspect-ratio:1/1!important}
+html body .s10:not(.lt2) .xph .ph5{top:7%!important}
+html body .s10:not(.lt2) .xph .ph5i.lk{height:820px!important}
+/* ===== v67: 03 линия ===== */
+.al{height:340vh;position:relative}
+.als{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+.alt{position:relative;display:flex;gap:0;padding:0 56px;will-change:transform}
+.alline{position:absolute;left:56px;right:56px;top:28px;height:2px;background:rgba(28,27,25,.12)}
+.alline i{position:absolute;inset:0;background:var(--acT);transform-origin:left;transform:scaleX(var(--lf,0))}
+.ls{flex:none;width:560px;padding-right:96px;color:inherit!important;text-decoration:none;opacity:.35;transition:opacity .6s}
+.ls.on{opacity:1}
+.lsn{display:flex;align-items:center;gap:12px;height:58px;font:500 15px IT;color:var(--mut)}
+.lsn i{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px rgba(28,27,25,.25);transition:background .5s,box-shadow .5s;position:relative;z-index:1}
+.ls.on .lsn i,.ls.was .lsn i{background:var(--ac);box-shadow:0 0 0 4px #fff}
+.lsi{display:block;margin-top:18px;height:44vh;border-radius:12px;overflow:hidden}
+.lsi img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.ls.on .lsi img{transform:none}
+.ls b{display:block;margin-top:28px;font:500 40px/1.05 IT;letter-spacing:-.035em}
+.ls p{margin:14px 0 0;font:400 18px/1.5 IT;max-width:420px}
+.ls .mr{display:block;margin-top:16px;font:500 16px IT;color:var(--acT)}
+
+/* ===== v67: 03 вокруг человека ===== */
+.aa{height:340vh;position:relative}
+.aas{position:sticky;top:0;height:100vh;overflow:hidden}
+.aaz{position:absolute;left:50%;bottom:0;width:1200px;height:80vh;transform:translateX(-50%)}
+.aap{position:absolute;left:50%;bottom:0;height:100%;transform:translateX(-50%);z-index:2}
+.aao{top:40%}
+.aaz .orb-f{z-index:5}.aaz .orb-f .o1{opacity:.5}
+.aao path{stroke-dashoffset:0}
+.aadot{position:absolute;left:0;top:40%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px #fff,0 6px 18px -6px rgba(0,0,0,.4);z-index:3;will-change:transform}
+.ac{position:absolute;width:330px;padding:24px 26px 26px;border-radius:12px;background:#F1EDE1;color:inherit!important;text-decoration:none;z-index:4;transform:translateY(10px);transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1),background .6s}
+.ac>*{opacity:.4;transition:opacity .6s}.ac.on>*{opacity:1}
+.ac.on{transform:none;background:#fff;box-shadow:0 24px 60px -30px rgba(28,27,25,.35)}
+.ac0{left:56px;top:16vh}.ac1{right:56px;top:16vh}.ac2{left:56px;top:54vh}.ac3{right:56px;top:54vh}
+.acn{font:500 14px IT;color:var(--acT)}
+.ac b{display:block;margin-top:10px;font:500 28px/1.08 IT;letter-spacing:-.03em}
+.ac p{margin:10px 0 0;font:400 16px/1.5 IT}
+.ac .mr{display:block;margin-top:12px;font:500 15px IT;color:var(--acT)}
+html[data-ap="4"] .apv4,html[data-ap="5"] .apv5{display:block}
+html[data-ap="4"] .ap,html[data-ap="5"] .ap{padding-bottom:0}
+@media (prefers-reduced-motion:reduce){.pl{transition:none}}
+
 .cmp .sep{width:1px;height:18px;background:#e2ded6;margin:0 4px}
 </style></head><body>
 
@@ -959,115 +1385,79 @@ html[data-s11="2"] .v11-2{display:block}
 <section class="hero" id="hero">
   <video id="vA" muted playsinline preload="auto"></video><video id="vB" muted playsinline preload="auto"></video><div class="hshade"></div><div class="leak" id="leak"></div>
   <header><img src="assets/web/logo_text.svg" alt="Конников Dental Concept"><nav><span>Подход</span><span>Направления</span><span>Случаи</span><span>Врачи</span><a class="hcab" href="#">Кабинет пациента</a><a class="hbtn" href="#">Записаться</a></nav></header>
-  <div class="mf" id="mf"></div><div class="hprog" id="hprog"><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="hsub"><p>Комплексная диагностика, <span class=nt data-q=mdp>междисциплинарный подход</span> и&nbsp;персональная стратегия лечения на&nbsp;долгие&nbsp;годы.</p>
-  <a href="#">( Узнать о&nbsp;нашем подходе → )</a></div>
+  <div class="mf" id="mf"></div><div class="hprog" id="hprog"><i></i><i></i><i></i><i></i></div><h1 class="hk">Стоматологическая клиника Олега Конникова</h1>
+  <div class="hsub"><p>Объединяем знания врачей разных специальностей, чтобы составить план лечения с&nbsp;учётом вашего здоровья, внешности и&nbsp;образа жизни.</p>
+  <a href="#approach">( Узнать о&nbsp;нашем подходе → )</a></div>
   <div class="steps" id="steps"></div>
 </section>
 
 <!-- 02 ФИЛОСОФИЯ -->
-<section class="s2">
-  <div class="wrap s2a">
+<section class="s2" id="essence">
+  <div class="es-t"><div class="wrap s2a">
     <span class="lbl ab-l">Философия лечения</span>
-    <p class="ab-t">Сначала понять. <em>Потом лечить.</em> Прежде чем принимать медицинские решения, мы&nbsp;стремимся понять <em>причины проблемы,</em> взаимосвязи в&nbsp;организме и&nbsp;индивидуальные особенности человека. Ведь <span style="white-space:nowrap">по-настоящему</span> качественное лечение начинается <em>с&nbsp;глубокого понимания.</em></p>
-    <div class="ab-p"><img src="assets/v22/AB1.jpg" alt=""></div>
+    <p class="ab-t"><em>Designed Around You.</em> В&nbsp;основе каждого решения стоит человек. Вся глубина медицинской экспертизы, возможности технологий и&nbsp;мастерство специалистов направлены на&nbsp;сохранение <em>здоровья, естественной эстетики</em> и&nbsp;<em>индивидуальности человека.</em></p>
+    <div class="ab-p"><img class="abt" src="assets/v22/AB1.jpg" alt=""><div class="abo" id="abo"><svg class="mo mo-b" viewBox="0 0 400 200" aria-hidden="true">
+<ellipse cx="200" cy="100" rx="190" ry="52" transform="rotate(-10 200 100)"/>
+<ellipse class="m2" cx="200" cy="100" rx="160" ry="36" transform="rotate(-18 200 100)"/></svg><img src="assets/v67/brand_person.png" alt=""><svg class="mo mo-f" viewBox="0 0 400 200" aria-hidden="true">
+<ellipse cx="200" cy="100" rx="190" ry="52" transform="rotate(-10 200 100)"/>
+<ellipse class="m2" cx="200" cy="100" rx="160" ry="36" transform="rotate(-18 200 100)"/></svg><i class="md" data-o="0" data-a="0"></i><i class="md" data-o="1" data-a="120"></i><i class="md" data-o="0" data-a="180"></i><i class="md" data-o="1" data-a="300"></i></div><div class="abr" id="abr"><img src="assets/v62/W2.jpg" alt=""></div></div>
+  </div></div>
+</section>
+
+<!-- 03 НАШ ПОДХОД -->
+<section class="ap" id="approach">
+  <div class="aph"><span class="lbl">The Konnikov Approach</span><h2>Наш подход <em>к&nbsp;лечению</em></h2></div>
+  <div class="apv apv1"><ol class="a1" id="a1"><li><a href="#s2b" data-i="0"><span class="n">(01)</span><b>Понять человека.</b><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="go"><i>→</i></span></a></li><li><a href="#team" data-i="1"><span class="n">(02)</span><b>Объединить экспертизу.</b><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="go"><i>→</i></span></a></li><li><a href="#self" data-i="2"><span class="n">(03)</span><b>Сохранить индивидуальность.</b><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="go"><i>→</i></span></a></li><li><a href="#s11" data-i="3"><span class="n">(04)</span><b>Думать на&nbsp;годы вперёд.</b><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="go"><i>→</i></span></a></li></ol><div class="a1f" id="a1f" aria-hidden="true"><img src="assets/v22/D1.jpg" alt="" style="object-position:35% 50%" class=on><img src="assets/v22/T1.jpg" alt="" style="object-position:62% 45%"><img src="assets/v22/F1.jpg" alt="" style="object-position:50% 40%"><img src="assets/v63/L4.jpg" alt="" style="object-position:50% 45%"></div></div><div class="apv apv2"><div class="a2" id="a2"><a class="a2p on" href="#s2b" data-i="0"><img src="assets/v22/D1.jpg" alt="" style="object-position:35% 50%" loading="lazy"><span class="n">(01)</span><div class="a2t"><span class="k">Понять</span><b>Понять человека.</b><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="mr">Подробнее →</span></div></a><a class="a2p" href="#team" data-i="1"><img src="assets/v22/T1.jpg" alt="" style="object-position:62% 45%" loading="lazy"><span class="n">(02)</span><div class="a2t"><span class="k">Объединить</span><b>Объединить экспертизу.</b><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="mr">Подробнее →</span></div></a><a class="a2p" href="#self" data-i="2"><img src="assets/v22/F1.jpg" alt="" style="object-position:50% 40%" loading="lazy"><span class="n">(03)</span><div class="a2t"><span class="k">Сохранить</span><b>Сохранить индивидуальность.</b><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="mr">Подробнее →</span></div></a><a class="a2p" href="#s11" data-i="3"><img src="assets/v63/L4.jpg" alt="" style="object-position:50% 45%" loading="lazy"><span class="n">(04)</span><div class="a2t"><span class="k">Думать</span><b>Думать на&nbsp;годы вперёд.</b><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="mr">Подробнее →</span></div></a></div></div><div class="apv apv6"><ol class="a6"><li><a href="#und"><span class="n">(01)</span><b>Понять человека.</b><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="go">→</span></a></li><li><a href="#team"><span class="n">(02)</span><b>Объединить экспертизу.</b><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="go">→</span></a></li><li><a href="#self"><span class="n">(03)</span><b>Сохранить индивидуальность.</b><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="go">→</span></a></li><li><a href="#s11"><span class="n">(04)</span><b>Думать на&nbsp;годы вперёд.</b><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="go">→</span></a></li></ol></div><div class="apv apv4"><div class="al" id="al"><div class="als"><div class="alt" id="alt"><span class="alline"><i id="alfill"></i></span><a class="ls" href="#s2b" data-i="0"><span class="lsn"><i></i>(01) · Understanding</span><span class="lsi"><img src="assets/v22/D1.jpg" alt="" style="object-position:35% 50%" loading="lazy"></span><b>Понять человека.</b><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="mr">Подробнее →</span></a><a class="ls" href="#team" data-i="1"><span class="lsn"><i></i>(02) · Integration</span><span class="lsi"><img src="assets/v22/T1.jpg" alt="" style="object-position:62% 45%" loading="lazy"></span><b>Объединить экспертизу.</b><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="mr">Подробнее →</span></a><a class="ls" href="#self" data-i="2"><span class="lsn"><i></i>(03) · Authenticity</span><span class="lsi"><img src="assets/v62/W3.jpg" alt="" style="object-position:50% 35%" loading="lazy"></span><b>Сохранить индивидуальность.</b><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="mr">Подробнее →</span></a><a class="ls" href="#s11" data-i="3"><span class="lsn"><i></i>(04) · Long-term value</span><span class="lsi"><img src="assets/v63/L4.jpg" alt="" style="object-position:50% 45%" loading="lazy"></span><b>Думать на&nbsp;годы вперёд.</b><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="mr">Подробнее →</span></a></div></div></div></div><div class="apv apv5"><div class="aa" id="aa"><div class="aas"><div class="aaz"><svg class="orb aao orb-b" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+<path class="o0" pathLength="1" d="M20 200 A580 160 0 0 1 1180 200" transform="rotate(-8 600 200)"/>
+<path class="o1" pathLength="1" d="M90 200 A510 115 0 0 1 1110 200" transform="rotate(-15 600 200)"/></svg><img class="aap" src="assets/v67/brand_person.png" alt=""><svg class="orb aao orb-f" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+<path class="o0" pathLength="1" d="M20 200 A580 160 0 0 0 1180 200" transform="rotate(-8 600 200)"/>
+<path class="o1" pathLength="1" d="M90 200 A510 115 0 0 0 1110 200" transform="rotate(-15 600 200)"/></svg><span class="aadot" id="aadot"></span></div><a class="ac ac0" href="#s2b" data-i="0"><span class="acn">(01) · Understanding</span><b>Понять человека.</b><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="mr">Подробнее →</span></a><a class="ac ac1" href="#team" data-i="1"><span class="acn">(02) · Integration</span><b>Объединить экспертизу.</b><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="mr">Подробнее →</span></a><a class="ac ac2" href="#self" data-i="2"><span class="acn">(03) · Authenticity</span><b>Сохранить индивидуальность.</b><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="mr">Подробнее →</span></a><a class="ac ac3" href="#s11" data-i="3"><span class="acn">(04) · Long-term value</span><b>Думать на&nbsp;годы вперёд.</b><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="mr">Подробнее →</span></a></div></div></div><div class="apv apv3"><div class="a3" id="a3"><div class="a3s"><div class="a3p" id="a3p"><img src="assets/v22/D1.jpg" alt="" style="object-position:35% 50%" loading="lazy"><img src="assets/v22/T1.jpg" alt="" style="object-position:62% 45%" loading="lazy"><img src="assets/v22/F1.jpg" alt="" style="object-position:50% 40%" loading="lazy"><img src="assets/v63/L4.jpg" alt="" style="object-position:50% 45%" loading="lazy"><span class="a3c" id="a3c">(01)</span></div><ol class="a3l" id="a3l"><li data-i="0" class=on><a href="#s2b"><b>Понять человека.</b><div class="a3d"><div><p>Выясняем, что вас беспокоит и&nbsp;как это влияет на&nbsp;вашу жизнь.</p><span class="mr">Подробнее →</span></div></div></a></li><li data-i="1"><a href="#team"><b>Объединить экспертизу.</b><div class="a3d"><div><p>Согласуем решения врачей разных специальностей в&nbsp;одном плане лечения.</p><span class="mr">Подробнее →</span></div></div></a></li><li data-i="2"><a href="#self"><b>Сохранить индивидуальность.</b><div class="a3d"><div><p>Обсуждаем, что вы&nbsp;хотите изменить и&nbsp;какие черты своей улыбки особенно цените.</p><span class="mr">Подробнее →</span></div></div></a></li><li data-i="3"><a href="#s11"><b>Думать на&nbsp;годы вперёд.</b><div class="a3d"><div><p>Заранее обсуждаем, как поддерживать результат после завершения лечения.</p><span class="mr">Подробнее →</span></div></div></a></li></ol></div></div></div>
+</section>
+
+<section class="und" id="und"><div class="und-w">
+  <div class="und-ph"><img src="assets/v86/u2.jpg" alt="" loading="lazy"></div>
+  <div class="und-t"><span class="lbl">Диагностика</span>
+    <h2>Сначала понять.<br><em>Потом лечить.</em></h2>
+    <p>Прежде чем приступать к&nbsp;лечению, мы&nbsp;изучаем причины проблемы, анализируем взаимосвязи и&nbsp;оцениваем исходную клиническую ситуацию. Качественное лечение начинается с&nbsp;точной диагностики и&nbsp;глубокого понимания пациента.</p>
+    <ol class="und-k">
+      <li><span class="n">01</span><b>Диагностическая экспертиза</b><small>КТ, сканирование, функциональные тесты</small></li>
+      <li><span class="n">02</span><b>Комплексный анализ</b><small>Связь зубов, прикуса, сустава и&nbsp;мышц</small></li>
+      <li><span class="n">03</span><b>Медицинское решение</b><small>Общая стратегия специалистов</small></li>
+      <li><span class="n">04</span><b>Ценность</b><small>Лечение причины, результат на&nbsp;годы</small></li>
+    </ol>
+    <a class="pb und-a" href="#">( Как проходит первый визит → )</a>
   </div>
+</div></section>
+
+<section class="s2 s2x" hidden>
   <div class="s2b" id="s2b"><div class="stage2">
     <div class="l">
       <div class="big"><span class="pre" id="pre">Понять</span><span class="ttl" id="ttl"></span></div>
       <p class="cap" id="cap"></p>
       <ol class="rail" id="rail"></ol>
-      <a class="fill fin" id="fin" href="#">Наша философия</a>
+      <a class="fill fin" id="fin" href="#">Как проходит первый визит →</a>
     </div>
     <div class="r" id="pics"></div>
   </div></div>
 </section>
 
-<!-- 03 ИНДИВИДУАЛЬНОСТЬ -->
-<section class="s3"><div class="wrap in">
-  <div class="photo rv" id="fph">
-  <div class="fw" data-src="assets/v62/W1.jpg"></div>
-  <i class="af" id="af"><b></b><b></b><b></b><b></b></i><div class="gcs"><div class="gb"><b>Сустав и прикус</b><small>КТ и функциональная диагностика</small></div><div class="gb"><b>Улыбка в лице</b><small>Пропорции, линия губ, цифровая модель</small></div><div class="gb"><b>План под ваш график</b><small>Визиты по вторникам после 19:00</small></div><div class="gb"><b>Ваш результат</b><small>Естественный цвет и форма зубов</small></div></div></div>
-  <div class="side rv"><div><span class="lbl">Персональный план</span><h2 style="margin-top:28px">Ваша индивидуальность <em>определяет наш подход</em></h2>
-    <p>Мы не&nbsp;стремимся к&nbsp;универсальным стандартам красоты. Каждое решение учитывает особенности вашего здоровья, внешности и&nbsp;образа жизни, чтобы сохранить естественную гармонию и&nbsp;то, что делает вас собой.</p></div>
-    <div><span class="fh3">Что мы учитываем</span><ul class="f3"><li><span class="fn">01</span><b>Здоровье</b><span class="fd">Состояние <span class=nt data-q=sus>сустава</span> и&nbsp;мышц, общие заболевания, лекарства, которые вы&nbsp;принимаете</span></li><li><span class="fn">02</span><b>Внешность</b><span class="fd">Черты лица, форма и&nbsp;цвет зубов, ваша улыбка в&nbsp;разговоре</span></li><li><span class="fn">03</span><b>Образ жизни</b><span class="fd">Работа, спорт, поездки и&nbsp;сколько визитов вам&nbsp;удобно в&nbsp;месяц</span></li><li><span class="fn">04</span><b>Личные ожидания</b><span class="fd">Что&nbsp;для&nbsp;вас&nbsp;важно в&nbsp;результате, в&nbsp;сроках и&nbsp;в&nbsp;бюджете</span></li></ul>
-    <a class="pb" href="#" style="display:block;margin-top:28px">( Наш подход к&nbsp;эстетике → )</a></div></div>
-</div></section>
-
-
-
 <!-- 04 КОМАНДА -->
-<section class="s4"><img src="assets/v22/T1.jpg" alt="">
-  <div class="t rv"><span class="lbl">Междисциплинарный подход</span><h2 style="margin-top:28px">Объединяем экспертизу команды <em>вокруг вас</em></h2>
-  <p>Знания и&nbsp;опыт врачей разных направлений складываются в&nbsp;одну стратегию лечения, чтобы находить комплексные решения с&nbsp;учётом ваших особенностей.</p><a class="pb" href="#" style="color:#fff;display:inline-block;margin-top:28px">( Как мы работаем → )</a></div>
-  <div class="spec"><div class="chips"><span class=nt data-q=gn>Гнатолог</span><span>Ортопед</span><span>Ортодонт</span><span>Хирург</span><span>Эндодонт</span><span>Терапевт</span></div>
-  <div class="card"><span class="num">Единая цифровая карта пациента</span><b>Одна стратегия лечения</b><small>Диагностика, решения специалистов и&nbsp;этапы собраны в&nbsp;одном плане, который видят и&nbsp;врачи, и&nbsp;пациент.</small></div></div>
-</section>
+<section class="s4" id="team"><img src="assets/v22/T1.jpg" alt="">
+  <div class="t rv"><span class="lbl">Команда</span><h2 style="margin-top:28px">Один пациент. <em>Одна стратегия лечения</em></h2>
+  <p>В&nbsp;клинике Олега Конникова ведущий врач обсуждает с&nbsp;вами цели лечения и&nbsp;при необходимости подключает коллег. Вместе они определяют, с&nbsp;чего начать, в&nbsp;каком порядке действовать и&nbsp;кто отвечает за&nbsp;каждый этап.</p><a class="pb" href="#doctors" style="color:#fff;display:inline-block;margin-top:28px">( Познакомиться с&nbsp;командой → )</a></div>
+  </section>
 
-<!-- 05 ПУТЬ -->
-<section class="s5"><div class="wrap">
-  <div class="head"><div><span class="lbl">Путь пациента</span><h2 style="margin-top:28px;max-width:820px">Понятный путь от&nbsp;диагностики <em>до&nbsp;результата</em></h2></div><a class="pb" href="#">( Этапы лечения → )</a></div>
-  <div class="l5"><p class="lead5">Мы&nbsp;разрабатываем персональную дорожную карту лечения с&nbsp;учётом особенностей вашего здоровья, последовательности процедур, согласованной работы специалистов, сроков и&nbsp;стоимости. Чтобы каждый этап был&nbsp;ясным, а&nbsp;путь к&nbsp;результату комфортным и&nbsp;предсказуемым.</p>
-  <div class="plan5"><div class="p5l"><span class="p5t">Ваш план лечения</span><ul><li><b>Этапы</b><span>порядок процедур</span></li><li><b>Специалисты</b><span>кто ведёт каждый этап</span></li><li><b>Сроки</b><span>когда и&nbsp;сколько визитов</span></li><li><b>Стоимость</b><span>по&nbsp;каждому этапу</span></li></ul><a class="p5c" href="#">( План и&nbsp;визиты в&nbsp;личном кабинете → )</a></div><div class="ph5" aria-hidden="true"><div class="ph5s"><div class="ph5i">
-  <div class="cb-top"><span class="cb-lg">Конников</span><span class="cb-av">АС</span></div>
-  <div class="cb-hi">Добрый день, <em>Анна</em></div>
-  <div class="cb-v"><div class="cb-r"><span>Ближайший визит</span><span>через 3&nbsp;дня</span></div><b>Чт, 20 ноября</b><i>в&nbsp;11:30</i><small>Олег Конников · коррекция сплинта</small></div>
-  <div class="cb-e"><div class="cb-r"><span>Этап 3 из&nbsp;6</span><span>Весь план →</span></div><b>Сплинт-<em>терапия</em></b><div class="cb-pr"><i class="d"></i><i class="d"></i><i class="h"></i><i></i><i></i><i></i></div><small>Дальше: примерка будущей улыбки</small></div>
-  <div class="cb-g"><div><span class="cb-n">1 новый</span><b>Документы <em>и&nbsp;снимки</em></b></div><div><span>Памятка</span><b>Как носить <em>сплинт</em></b></div></div>
-</div></div></div></div></div>
-  <div class="stack" id="stack">
-  <article class="pc" style="--i:0">
-    <div class="pt"><div class="pn"><span>( 01 / 04 )</span></div>
-      <h3>Диагностика</h3><p class="ps">Полная картина состояния здоровья</p>
-      <dl><div><dt>Что происходит</dt><dd><span class=nt data-q=kt>Компьютерная томография</span>, сканирование и&nbsp;<span class=nt data-q=fd>функциональная диагностика</span> челюсти и&nbsp;прикуса</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог и&nbsp;ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Разбор результатов с&nbsp;врачом: что&nbsp;происходит и&nbsp;почему</dd></div></dl></div>
-    <div class="pi"><img src="assets/v22/ct_skull.jpg" style="object-position:28% 50%" alt=""></div>
-  </article>
-  <article class="pc dk" style="--i:1">
-    <div class="pt"><div class="pn"><span>( 02 / 04 )</span></div>
-      <h3>Планирование</h3><p class="ps">Согласованная стратегия специалистов</p>
-      <dl><div><dt>Что происходит</dt><dd>Специалисты разных направлений вместе разбирают результаты диагностики и&nbsp;собирают единую стратегию лечения</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог, ортопед, ортодонт, хирург</dd></div><div><dt>Что вы получаете</dt><dd>План лечения с&nbsp;этапами, примерными сроками и&nbsp;стоимостью. Каждое решение объяснено</dd></div></dl></div>
-    <div class="pi"><img src="assets/v26/w_nv6_2.jpg" style="object-position:50% 50%" alt=""></div>
-  </article>
-  <article class="pc" style="--i:2">
-    <div class="pt"><div class="pn"><span>( 03 / 04 )</span></div>
-      <h3>Лечение</h3><p class="ps">Последовательная реализация плана</p>
-      <dl><div><dt>Что происходит</dt><dd>Врачи проводят лечение строго по&nbsp;утверждённому плану и&nbsp;в&nbsp;согласованной последовательности</dd></div><div><dt>Кто участвует</dt><dd>Профильные специалисты по&nbsp;плану</dd></div><div><dt>Что вы получаете</dt><dd>Проверку результата на&nbsp;каждом этапе, без&nbsp;неожиданных решений</dd></div></dl></div>
-    <div class="pi"><img src="assets/v26/w_nv2_2.jpg" style="object-position:50% 50%" alt=""></div>
-  </article>
-  <article class="pc" style="--i:3">
-    <div class="pt"><div class="pn"><span>( 04 / 04 )</span></div>
-      <h3>Контроль</h3><p class="ps">Оценка результата и&nbsp;сопровождение</p>
-      <dl><div><dt>Что происходит</dt><dd>Врач оценивает результат и&nbsp;следит, чтобы он&nbsp;сохранялся годами</dd></div><div><dt>Кто участвует</dt><dd>Ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Плановые визиты, наблюдение и&nbsp;личный кабинет, где видны все этапы, снимки и&nbsp;рекомендации врача</dd></div></dl></div>
-    <div class="pi"><img src="assets/v26/w_nv6_1.jpg" style="object-position:50% 55%" alt=""></div>
-  </article>
-  <div class="stk-end"></div></div>
-  <div class="go5"><a class="fill" href="#">Записаться на&nbsp;диагностику →</a></div>
-</div></section>
-
-<!-- 06 ИСТОРИИ И СЛУЧАИ -->
-<section class="s69" id="cases"><div class="wrap">
-  <div class="head"><div><span class="lbl">Истории и&nbsp;клинические случаи</span><h2 style="margin-top:28px;max-width:860px">Результаты, за&nbsp;которыми стоит <em>система</em></h2>
-  </div><a class="pb" href="#">( Все случаи → )</a></div>
-  <div class="ctabs"><div class="tb" id="ctb"><button class="on" data-i="0"><span>01</span>Ирина, 52 · Гнатология</button><button class="" data-i="1"><span>02</span>Андрей, 57 · Ортопедия</button><button class="" data-i="2"><span>03</span>Мария, 29 · Ортодонтия</button></div><div class="carr"><button id="cprev" aria-label="Назад">←</button><button id="cnext" aria-label="Вперёд">→</button></div></div>
-  <div class="cframe" id="cframe">
-    <div class="cp"><img src="assets/v22/S1.jpg" class="on" alt=""><img src="assets/v22/S2.jpg" class="" alt=""><img src="assets/v22/S3.jpg" class="" alt=""><div class="sg"></div><div class="cq"><span class="cqt" id="cqt" hidden>Повседневная жизнь</span><p id="cqq">«Десять лет&nbsp;просыпалась с&nbsp;тяжёлой головой и&nbsp;думала, что&nbsp;это&nbsp;давление. Теперь утро начинается с&nbsp;кофе на&nbsp;балконе, таблетки от&nbsp;головы лежат нетронутыми с&nbsp;весны.»</p><span class="cqw" id="cqw">Ирина, 52 · Гнатология</span></div></div>
-    <div class="cr">
-      <div class="ba" id="ba"><div class="bb"></div><div class="baf"></div><i class="bh"></i>
-        <span class="bl l">До</span><span class="bl r">После</span><input type="range" min="0" max="100" value="50" aria-label="До и после"></div>
-      <div class="kx"><ol class="ks" id="ks"><li><span class="kn">01</span><b>Исходная проблема</b><span class="kv">Тяжёлая голова и&nbsp;боль в&nbsp;челюсти по&nbsp;утрам, ночью сжимала зубы</span></li><li><span class="kn">02</span><b>Диагностика</b><span class="kv"><span class=nt data-q=kt>КТ</span>&nbsp;височно-нижнечелюстного сустава, функциональная диагностика прикуса</span></li><li><span class="kn">03</span><b>План</b><span class="kv">Капа на&nbsp;шесть месяцев, затем коррекция прикуса</span></li><li><span class="kn">04</span><b>Специалисты</b><span class="kv">Гнатолог, ортопед</span></li><li><span class="kn">05</span><b>Результат</b><span class="kv">Боль ушла за&nbsp;три&nbsp;месяца, прикус стабилен второй год</span></li></ol><a class="pb" href="#">( Клинический случай целиком → )</a></div>
-    </div>
-  </div>
-</div></section>
 <!-- 07 ОЛЕГ -->
-<section class="s7"><div class="wrap">
+<section class="s7" id="doctors"><div class="wrap">
   <div class="head"><div><span class="lbl">Основатель и&nbsp;команда</span><h2 style="margin-top:28px">Экспертиза Олега Конникова. <em>Работа всей команды</em></h2></div></div>
   <div class="tg7 rv"><img src="assets/v45/G.jpg" alt="Команда клиники"></div>
   <div class="tl" id="tl">
     <figure class="tc to"><div class="tp"><img src="assets/v45/PO.jpg" alt="Олег Конников"></div>
       <div class="tq"><span class="lbl">Основатель клиники</span><blockquote>«Настоящая медицина начинается с&nbsp;понимания человека. Его здоровья. Его особенностей. Его индивидуальности.»</blockquote>
-      <div class="who">Олег Конников<span>Главный врач, гнатолог, ортопед</span></div><a class="pb" href="#">( Познакомиться с&nbsp;командой → )</a></div></figure>
+      <div class="who">Олег Конников<span>Главный врач, гнатолог, ортопед</span></div></div></figure>
     <figure class="tc"><div class="tp"><img src="assets/v45/P1.jpg" alt="" loading="lazy"><blockquote>«Сначала смотрю, как работают сустав и&nbsp;мышцы. Зубы потом.»</blockquote></div><figcaption>Гнатолог</figcaption></figure><figure class="tc"><div class="tp"><img src="assets/v45/P2.jpg" alt="" loading="lazy"><blockquote>«Хорошая коронка служит годами и&nbsp;всё это время выглядит естественно.»</blockquote></div><figcaption>Стоматолог-ортопед</figcaption></figure><figure class="tc"><div class="tp"><img src="assets/v45/P3.jpg" alt="" loading="lazy"><blockquote>«Сначала выстраиваю прикус. Ровные зубы приходят вместе с&nbsp;ним.»</blockquote></div><figcaption>Ортодонт</figcaption></figure><figure class="tc"><div class="tp"><img src="assets/v45/P4.jpg" alt="" loading="lazy"><blockquote>«Хорошая операция та, о&nbsp;которой через неделю вы&nbsp;забываете.»</blockquote></div><figcaption>Хирург-имплантолог</figcaption></figure><figure class="tc"><div class="tp"><img src="assets/v45/P5.jpg" alt="" loading="lazy"><blockquote>«Я рядом весь приём: объясню, что сейчас будет, и&nbsp;подам воды.»</blockquote></div><figcaption>Ассистент врача</figcaption></figure><figure class="tc"><div class="tp"><img src="assets/v45/P6.jpg" alt="" loading="lazy"><blockquote>«Подберу время так, чтобы визит удобно встал в&nbsp;ваш день.»</blockquote></div><figcaption>Администратор</figcaption></figure>
   </div>
+  <div class="tall"><a class="fill" href="#">Познакомиться со&nbsp;всей командой →</a><div class="tnav"><button class="tar" data-d="-1" aria-label="Назад">←</button><button class="tar" data-d="1" aria-label="Вперёд">→</button></div></div>
 </div></section>
 
 
@@ -1083,17 +1473,131 @@ html[data-s11="2"] .v11-2{display:block}
       <span class="db"><span class="dn">(05)</span><b>Эндодонтия</b><span class="dd">Лечение каналов под&nbsp;микроскопом</span></span></a><i class="de"></i><a class="dc" href="#"><span class="dt"><img src="assets/v26/w_image22.jpg" alt=""><span class="dbk">Записаться →</span></span>
       <span class="db"><span class="dn">(06)</span><b>Терапия</b><span class="dd">Кариес, пульпит, периодонтит, гигиена</span></span></a></div>
 </div></section>
+<!-- 03 ИНДИВИДУАЛЬНОСТЬ -->
+<section class="s3" id="self"><div class="wrap in ind-a">
+  <div class="photo rv" id="fph">
+  <div class="fw" data-src="assets/v62/W1.jpg"></div>
+  <i class="af" id="af"><b></b><b></b><b></b><b></b></i><div class="gcs"><div class="gb"><b>Сустав и прикус</b><small>КТ и функциональная диагностика</small></div><div class="gb"><b>Улыбка в лице</b><small>Пропорции, линия губ, цифровая модель</small></div><div class="gb"><b>План под ваш график</b><small>Визиты по вторникам после 19:00</small></div><div class="gb"><b>Ваш результат</b><small>Естественный цвет и форма зубов</small></div></div></div>
+  <div class="side rv"><div><span class="lbl">Персональный план</span><h2 style="margin-top:28px">Ваша индивидуальность <em>определяет наш подход</em></h2>
+    <p>Мы не&nbsp;стремимся к&nbsp;универсальным стандартам красоты. Каждое решение учитывает особенности вашего здоровья, внешности и&nbsp;образа жизни, чтобы сохранить естественную гармонию и&nbsp;то, что делает вас собой.</p></div>
+    <div><span class="fh3">Что мы учитываем</span><ul class="f3"><li><span class="fn">01</span><b>Здоровье</b><span class="fd">Состояние <span class=nt data-q=sus>сустава</span> и&nbsp;мышц, общие заболевания, лекарства, которые вы&nbsp;принимаете</span></li><li><span class="fn">02</span><b>Внешность</b><span class="fd">Черты лица, форма и&nbsp;цвет зубов, ваша улыбка в&nbsp;разговоре</span></li><li><span class="fn">03</span><b>Образ жизни</b><span class="fd">Работа, спорт, поездки и&nbsp;сколько визитов вам&nbsp;удобно в&nbsp;месяц</span></li><li><span class="fn">04</span><b>Личные ожидания</b><span class="fd">Что&nbsp;для&nbsp;вас&nbsp;важно в&nbsp;результате, в&nbsp;сроках и&nbsp;в&nbsp;бюджете</span></li></ul>
+    <p class="q6">«Что в&nbsp;своей улыбке вы&nbsp;хотели&nbsp;бы сохранить?»</p></div></div>
+</div><div class="wrap ind-b"><div class="ib-h"><span class="lbl">Персональный план</span><div><h2>Ваша индивидуальность <em>определяет наш подход</em></h2>
+  <p>Мы не&nbsp;стремимся к&nbsp;универсальным стандартам красоты. Каждое решение учитывает особенности вашего здоровья, внешности и&nbsp;образа жизни, чтобы сохранить естественную гармонию и&nbsp;то, что делает вас собой.</p></div></div>
+  <ol class="ib-g"><li><span class="n">(01)</span><b>Здоровье</b><p>Состояние сустава и&nbsp;мышц, общие заболевания, лекарства, которые вы&nbsp;принимаете</p></li><li><span class="n">(02)</span><b>Внешность</b><p>Черты лица, форма и&nbsp;цвет зубов, ваша улыбка в&nbsp;разговоре</p></li><li><span class="n">(03)</span><b>Образ жизни</b><p>Работа, спорт, поездки и&nbsp;сколько визитов вам&nbsp;удобно в&nbsp;месяц</p></li><li><span class="n">(04)</span><b>Личные ожидания</b><p>Что&nbsp;для&nbsp;вас&nbsp;важно в&nbsp;результате, в&nbsp;сроках и&nbsp;в&nbsp;бюджете</p></li></ol>
+  <p class="ib-q">«Что в&nbsp;своей улыбке вы&nbsp;хотели&nbsp;бы сохранить?»</p>
+</div>
+</section>
+
+
+
+<!-- 06 ИСТОРИИ И СЛУЧАИ -->
+<section class="s69" id="cases"><div class="wrap">
+  <div class="head"><div><span class="lbl">Истории пациентов</span><h2 style="margin-top:28px;max-width:860px">За&nbsp;каждым результатом <em>своя история</em></h2>
+  <p class="lead">Что привело человека в&nbsp;клинику? Что ему хотелось изменить, а&nbsp;что&nbsp;— сохранить? Врачи объясняют, как принимали решения. Пациенты рассказывают, что изменилось в&nbsp;их&nbsp;жизни.</p>
+  </div><a class="pb" href="#">( Смотреть истории пациентов → )</a></div>
+  <div class="ctabs"><div class="tb" id="ctb"><button class="on" data-i="0"><span>01</span>Ирина, 52 · Гнатология</button><button class="" data-i="1"><span>02</span>Андрей, 57 · Ортопедия</button><button class="" data-i="2"><span>03</span>Мария, 29 · Ортодонтия</button></div><div class="carr"><button id="cprev" aria-label="Назад">←</button><button id="cnext" aria-label="Вперёд">→</button></div></div>
+  <div class="cframe" id="cframe">
+    <div class="cp"><img src="assets/v22/S1.jpg" class="on" alt=""><img src="assets/v22/S2.jpg" class="" alt=""><img src="assets/v22/S3.jpg" class="" alt=""><div class="sg"></div><div class="cq"><span class="cqt" id="cqt" hidden>Повседневная жизнь</span><p id="cqq">«Десять лет&nbsp;просыпалась с&nbsp;тяжёлой головой и&nbsp;думала, что&nbsp;это&nbsp;давление. Теперь утро начинается с&nbsp;кофе на&nbsp;балконе, таблетки от&nbsp;головы лежат нетронутыми с&nbsp;весны.»</p><span class="cqw" id="cqw">Ирина, 52 · Гнатология</span></div></div>
+    <div class="cr">
+      <div class="ba" id="ba"><div class="bb"></div><div class="baf"></div><i class="bh"></i>
+        <span class="bl l">До</span><span class="bl r">После</span><input type="range" min="0" max="100" value="50" aria-label="До и после"></div>
+      <div class="kx"><ol class="ks" id="ks"><li><span class="kn">01</span><b>Исходная проблема</b><span class="kv">Тяжёлая голова и&nbsp;боль в&nbsp;челюсти по&nbsp;утрам, ночью сжимала зубы</span></li><li><span class="kn">02</span><b>Диагностика</b><span class="kv"><span class=nt data-q=kt>КТ</span>&nbsp;височно-нижнечелюстного сустава, функциональная диагностика прикуса</span></li><li><span class="kn">03</span><b>План</b><span class="kv">Капа на&nbsp;шесть месяцев, затем коррекция прикуса</span></li><li><span class="kn">04</span><b>Специалисты</b><span class="kv">Гнатолог, ортопед</span></li><li><span class="kn">05</span><b>Результат</b><span class="kv">Боль ушла за&nbsp;три&nbsp;месяца, прикус стабилен второй год</span></li></ol><a class="pb" href="#">( Клинический случай целиком → )</a></div>
+    </div>
+  </div>
+</div></section>
+<!-- 05 ПУТЬ -->
+<section class="s5"><div class="wrap">
+  <div class="head"><div><span class="lbl">Путь пациента</span><h2 style="margin-top:28px;max-width:820px">Понятный путь от&nbsp;диагностики <em>до&nbsp;результата</em></h2></div></div>
+  <div class="l5"><p class="lead5">Вы&nbsp;знаете, какие этапы предстоят, какие специалисты будут участвовать в&nbsp;лечении, сколько времени оно может занять и&nbsp;как формируется его стоимость.</p>
+  <a class="pb l5a" href="#">( Посмотреть пример плана лечения → )</a></div>
+  <div class="jx">
+  <div class="jnav" role="tablist"><button class="jn on" data-i="0"><span class="n">01</span><b>Первичная консультация</b><i></i></button><button class="jn" data-i="1"><span class="n">02</span><b>Комплексная диагностика</b><i></i></button><button class="jn" data-i="2"><span class="n">03</span><b>Персональная стратегия лечения</b><i></i></button><button class="jn" data-i="3"><span class="n">04</span><b>Последовательная реализация</b><i></i></button><button class="jn" data-i="4"><span class="n">05</span><b>Долгосрочное наблюдение</b><i></i></button></div>
+  <div class="jpan"><div class="jp on" data-i="0"><div class="jpi"><img src="assets/v70/j1.jpg" alt="" loading="lazy" style="object-position:40% 50%"></div>
+  <div class="jpt"><span class="n">Этап 01 из 05</span><h3>Первичная консультация</h3><p class="ps">Знакомство и&nbsp;разговор о&nbsp;ваших целях</p>
+  <dl><div><dt>Что происходит</dt><dd>Врач расспрашивает, что вас беспокоит, проводит осмотр и&nbsp;объясняет, какая диагностика нужна</dd></div><div><dt>Кто участвует</dt><dd>Ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Понимание, с&nbsp;чего начать, и&nbsp;план диагностики</dd></div></dl></div></div><div class="jp" data-i="1"><div class="jpi"><img src="assets/v70/j2.jpg" alt="" loading="lazy" style="object-position:45% 40%"></div>
+  <div class="jpt"><span class="n">Этап 02 из 05</span><h3>Комплексная диагностика</h3><p class="ps">Полная картина состояния здоровья</p>
+  <dl><div><dt>Что происходит</dt><dd>Компьютерная томография, сканирование и&nbsp;функциональная диагностика челюсти и&nbsp;прикуса</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог и&nbsp;ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Разбор результатов с&nbsp;врачом: что&nbsp;происходит и&nbsp;почему</dd></div></dl></div></div><div class="jp" data-i="2"><div class="jpi"><img src="assets/v70/j3.jpg" alt="" loading="lazy" style="object-position:30% 50%"></div>
+  <div class="jpt"><span class="n">Этап 03 из 05</span><h3>Персональная стратегия лечения</h3><p class="ps">Согласованное решение специалистов</p>
+  <dl><div><dt>Что происходит</dt><dd>Специалисты разных направлений вместе разбирают результаты диагностики и&nbsp;собирают единую стратегию лечения</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог, ортопед, ортодонт, хирург</dd></div><div><dt>Что вы получаете</dt><dd>План лечения с&nbsp;этапами, примерными сроками и&nbsp;стоимостью. Каждое решение объяснено</dd></div></dl></div></div><div class="jp" data-i="3"><div class="jpi"><img src="assets/v70/j4.jpg" alt="" loading="lazy" style="object-position:55% 40%"></div>
+  <div class="jpt"><span class="n">Этап 04 из 05</span><h3>Последовательная реализация</h3><p class="ps">Лечение по&nbsp;согласованному плану</p>
+  <dl><div><dt>Что происходит</dt><dd>Врачи проводят лечение по&nbsp;утверждённому плану и&nbsp;в&nbsp;согласованной последовательности</dd></div><div><dt>Кто участвует</dt><dd>Профильные специалисты по&nbsp;плану</dd></div><div><dt>Что вы получаете</dt><dd>Проверку результата на&nbsp;каждом этапе, без&nbsp;неожиданных решений</dd></div></dl></div></div><div class="jp" data-i="4"><div class="jpi"><img src="assets/v70/j5.jpg" alt="" loading="lazy" style="object-position:50% 45%"></div>
+  <div class="jpt"><span class="n">Этап 05 из 05</span><h3>Долгосрочное наблюдение</h3><p class="ps">Оценка результата и&nbsp;сопровождение</p>
+  <dl><div><dt>Что происходит</dt><dd>Врач оценивает результат и&nbsp;следит, чтобы он&nbsp;сохранялся годами</dd></div><div><dt>Кто участвует</dt><dd>Ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Плановые визиты и&nbsp;рекомендации врача, чтобы результат сохранялся</dd></div></dl></div></div></div>
+  </div>
+<div class="jold"><div class="stack" id="stack">
+  <article class="pc" style="--i:0">
+    <div class="pt"><div class="pn"><span>( 01 / 05 )</span></div>
+      <h3>Первичная консультация</h3><p class="ps">Знакомство и&nbsp;разговор о&nbsp;ваших целях</p>
+      <dl><div><dt>Что происходит</dt><dd>Врач расспрашивает, что вас беспокоит, проводит осмотр и&nbsp;объясняет, какая диагностика нужна</dd></div><div><dt>Кто участвует</dt><dd>Ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Понимание, с&nbsp;чего начать, и&nbsp;план диагностики</dd></div></dl></div>
+    <div class="pi"><img src="assets/v70/j1.jpg" style="object-position:40% 50%" alt="" loading="lazy"></div>
+  </article>
+  <article class="pc" style="--i:1">
+    <div class="pt"><div class="pn"><span>( 02 / 05 )</span></div>
+      <h3>Комплексная диагностика</h3><p class="ps">Полная картина состояния здоровья</p>
+      <dl><div><dt>Что происходит</dt><dd><span class=nt data-q=kt>Компьютерная томография</span>, сканирование и&nbsp;<span class=nt data-q=fd>функциональная диагностика</span> челюсти и&nbsp;прикуса</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог и&nbsp;ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Разбор результатов с&nbsp;врачом: что&nbsp;происходит и&nbsp;почему</dd></div></dl></div>
+    <div class="pi"><img src="assets/v70/j2.jpg" style="object-position:45% 40%" alt="" loading="lazy"></div>
+  </article>
+  <article class="pc" style="--i:2">
+    <div class="pt"><div class="pn"><span>( 03 / 05 )</span></div>
+      <h3>Персональная стратегия лечения</h3><p class="ps">Согласованное решение специалистов</p>
+      <dl><div><dt>Что происходит</dt><dd>Специалисты разных направлений вместе разбирают результаты диагностики и&nbsp;собирают единую стратегию лечения</dd></div><div><dt>Кто участвует</dt><dd>Гнатолог, ортопед, ортодонт, хирург</dd></div><div><dt>Что вы получаете</dt><dd>План лечения с&nbsp;этапами, примерными сроками и&nbsp;стоимостью. Каждое решение объяснено</dd></div></dl></div>
+    <div class="pi"><img src="assets/v70/j3.jpg" style="object-position:30% 50%" alt="" loading="lazy"></div>
+  </article>
+  <article class="pc" style="--i:3">
+    <div class="pt"><div class="pn"><span>( 04 / 05 )</span></div>
+      <h3>Последовательная реализация</h3><p class="ps">Лечение по&nbsp;согласованному плану</p>
+      <dl><div><dt>Что происходит</dt><dd>Врачи проводят лечение по&nbsp;утверждённому плану и&nbsp;в&nbsp;согласованной последовательности</dd></div><div><dt>Кто участвует</dt><dd>Профильные специалисты по&nbsp;плану</dd></div><div><dt>Что вы получаете</dt><dd>Проверку результата на&nbsp;каждом этапе, без&nbsp;неожиданных решений</dd></div></dl></div>
+    <div class="pi"><img src="assets/v70/j4.jpg" style="object-position:55% 40%" alt="" loading="lazy"></div>
+  </article>
+  <article class="pc" style="--i:4">
+    <div class="pt"><div class="pn"><span>( 05 / 05 )</span></div>
+      <h3>Долгосрочное наблюдение</h3><p class="ps">Оценка результата и&nbsp;сопровождение</p>
+      <dl><div><dt>Что происходит</dt><dd>Врач оценивает результат и&nbsp;следит, чтобы он&nbsp;сохранялся годами</dd></div><div><dt>Кто участвует</dt><dd>Ведущий врач</dd></div><div><dt>Что вы получаете</dt><dd>Плановые визиты и&nbsp;рекомендации врача, чтобы результат сохранялся</dd></div></dl></div>
+    <div class="pi"><img src="assets/v70/j5.jpg" style="object-position:50% 45%" alt="" loading="lazy"></div>
+  </article>
+  <div class="stk-end"></div></div>
+  <div class="go5"><a class="fill" href="#">Записаться на&nbsp;диагностику →</a></div>
+</div><div class="jlinks">
+    <a href="#"><span>Первичная консультация</span><b>Стоимость и&nbsp;что входит</b><i>→</i></a>
+    <a href="#"><span>Диагностика</span><b>Какие исследования и&nbsp;сколько стоят</b><i>→</i></a>
+    <a href="#"><span>Первый визит</span><b>Как подготовиться и&nbsp;что взять с&nbsp;собой</b><i>→</i></a>
+    <a class="jgo" href="#contact"><span>Запись</span><b>Записаться на&nbsp;первичную консультацию</b><i>→</i></a>
+  </div></div></section>
+
 <!-- 10 КЛИНИКА -->
 <section class="s10"><div class="wrap">
-  <div class="head"><div><span class="lbl">Клиника</span><h2 style="margin-top:28px">Забота о&nbsp;пациенте <em>в&nbsp;каждой детали</em></h2>
-  <p class="lead">Современные технологии, продуманное пространство и&nbsp;персональный сервис, чтобы каждый визит проходил спокойно.</p></div><a class="pb" href="#">( Познакомиться с&nbsp;клиникой → )</a></div>
-  <div class="cview"><div class="cimg" id="cimg"><img src="assets/v22/cl_space.jpg" class="on" alt=""><img src="assets/v22/cl_scan.jpg" class="" alt=""><img src="assets/v22/cl_lounge.jpg" class="" alt=""><img src="assets/v22/cl_welcome.jpg" class="" alt=""></div><div class="ctabs" id="ctabs"><button class="ct on" data-i="0"><span class="cb"><i></i></span><b>Пространство</b></button><button class="ct" data-i="1"><span class="cb"><i></i></span><b>Технологии</b></button><button class="ct" data-i="2"><span class="cb"><i></i></span><b>Ожидание</b></button><button class="ct" data-i="3"><span class="cb"><i></i></span><b>Сервис</b></button></div></div>
+  <div class="head"><div><h2>Забота, которая <em>не&nbsp;ограничивается приёмом</em></h2>
+  <p class="lead">Сопровождаем вас на&nbsp;протяжении лечения, помогаем ориентироваться в&nbsp;медицинских решениях и&nbsp;поддерживаем связь между визитами.</p></div></div>
+  <div class="xg"><div class="xc"><div class="xi"><img src="assets/v70/x1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Персональный координатор</b><p>Организационные вопросы и&nbsp;сопровождение на&nbsp;этапах лечения.</p></div><div class="xc"><div class="xi xph"><div class="plan5 in xpl"><div class="ph5" aria-hidden="true"><div class="ph5s"><div class="ph5i lk">
+  <div class="lk-sb"><strong>9:41</strong><span class="lk-ic"><span class="q1"></span><span class="q2"></span><span class="q3"></span><span class="q4"></span><span class="bt"></span></span></div>
+  <div class="lk-top"><img src="assets/web/logo_text.svg" alt=""><span class="lk-av">А</span></div>
+  <div class="lk-hi">Добрый день, Анна</div>
+  <div class="lk-v"><span class="lk-l">Ближайший визит</span><b>20 ноября, 11:30</b><small>Олег Конников · коррекция сплинта</small><div class="lk-bt"><span>Перенести</span><span class="on">Маршрут</span></div></div>
+  <div class="lk-e"><div class="lk-r"><span class="lk-l">План лечения</span><span class="lk-l">3 из 6</span></div><b>Сплинт-терапия</b><div class="lk-pr"><i class="d"></i><i class="d"></i><i class="h"></i><i></i><i></i><i></i></div></div>
+  <div class="lk-row"><span>Документы и снимки</span><em>2</em></div>
+  <div class="lk-row"><span>Рекомендации врача</span><em class="ar">›</em></div>
+</div></div></div></div></div><b>Личный кабинет</b><p>Информация о&nbsp;лечении и&nbsp;предстоящих визитах в&nbsp;защищённом пространстве.</p></div><div class="xc"><div class="xi"><img src="assets/v70/x4.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Комфорт и&nbsp;внимание</b><p>Уважение к&nbsp;вашему времени, потребностям и&nbsp;личным обстоятельствам.</p></div></div>
 </div></section>
+<!-- ЖУРНАЛ -->
+<section class="jrn" id="journal">
+  <div class="aph"><div><h2>Журнал <em>клиники</em></h2><p class="jl">Разговоры с&nbsp;врачами и&nbsp;пациентами о&nbsp;здоровье, естественной красоте и&nbsp;том, как стоматология меняет повседневную жизнь.</p></div></div>
+  <div class="jg"><a class="jc jc1" href="#"><span class="ji"><img src="assets/v71/jr1.jpg" alt="" style="object-position:50% 50%" loading="lazy"></span><span class="jt"><span class="ja">Разговор · Олег Конников</span><b>Что врач хочет узнать о&nbsp;вас до&nbsp;осмотра?</b><p>Разговор с&nbsp;Олегом Конниковым о&nbsp;вопросах, с&nbsp;которых начинается знакомство с&nbsp;пациентом.</p><span class="jr">Читать →</span></span></a><a class="jc jc2" href="#"><span class="ji"><img src="assets/v71/jr2.jpg" alt="" style="object-position:50% 50%" loading="lazy"></span><span class="jt"><span class="ja">Разбор случая · гнатолог и&nbsp;ортопед</span><b>Как несколько врачей приходят к&nbsp;одному плану?</b><p>Гнатолог и&nbsp;ортопед разбирают один случай и&nbsp;объясняют, как вместе выбирают последовательность лечения.</p><span class="jr">Читать →</span></span></a><a class="jc jc3" href="#"><span class="ji"><img src="assets/v71/jr3.jpg" alt="" style="object-position:50% 35%" loading="lazy"></span><span class="jt"><span class="ja">Эссе</span><b>Почему мы&nbsp;узнаём человека по&nbsp;улыбке?</b><p>О&nbsp;мимике, характере и&nbsp;деталях, которые хочется сохранить.</p><span class="jr">Читать →</span></span></a></div>
+  <a class="pb jall" href="#">( Читать журнал → )</a>
+</section>
+
 <!-- 11 ЦЕННОСТЬ НА ГОДЫ -->
-<section class="s11" id="s11"><div class="vpin"><div class="wrap">
+<section class="s10 lt2" id="s11"><div class="wrap">
+  <div class="head"><div><span class="lbl">После лечения</span><h2 style="margin-top:28px">Результат, который важен <em>не&nbsp;только сегодня</em></h2>
+  <p class="lead">Мы&nbsp;принимаем медицинские решения с&nbsp;учётом их&nbsp;долгосрочного влияния на&nbsp;здоровье, функциональность и&nbsp;естественную эстетику. После завершения лечения особое внимание уделяем профилактике и&nbsp;сохранению достигнутого результата.</p></div>
+  <p class="lt2-q">Завершение лечения не&nbsp;означает завершения отношений.</p></div>
+  <div class="xg"><div class="xc"><div class="xi"><img src="assets/v63/L2.jpg" alt="" loading="lazy" style="object-position:50% 55%"></div><b>Контрольные визиты</b><p>Наблюдение по&nbsp;медицинским показаниям.</p></div><div class="xc"><div class="xi"><img src="assets/v63/L1.jpg" alt="" loading="lazy" style="object-position:40% 45%"></div><b>Индивидуальная профилактика</b><p>Персональные рекомендации специалистов.</p></div><div class="xc"><div class="xi"><img src="assets/v63/L4.jpg" alt="" loading="lazy" style="object-position:60% 35%"></div><b>Преемственность заботы</b><p>Поддержка после завершения лечения.</p></div></div>
+</div></section>
+<section class="s11" id="s11o" hidden><div class="vpin"><div class="wrap">
   <span class="lbl">После лечения</span>
-  <h2>Результат, ценность которого <em>измеряется годами</em></h2>
-  <p class="lead">Мы&nbsp;смотрим на&nbsp;результат лечения шире стоматологии. Сохраняя здоровье, функцию и&nbsp;естественную эстетику, мы&nbsp;заботимся о&nbsp;вашем комфорте, уверенности в&nbsp;себе и&nbsp;качестве жизни на&nbsp;долгие годы.</p>
+  <h2>Результат, который важен <em>не&nbsp;только сегодня</em></h2>
+  <div class="l10"><p class="lead">Удобно&nbsp;ли вам жевать? Легко&nbsp;ли говорить? Нравится&nbsp;ли вам собственная улыбка? На&nbsp;контрольных встречах мы&nbsp;возвращаемся к&nbsp;тому, что было важно для&nbsp;вас в&nbsp;самом начале.</p>
+  <p class="lead">Когда лечение завершено, врач объясняет, как ухаживать за&nbsp;зубами дома, и&nbsp;вместе с&nbsp;вами планирует следующие осмотры.</p><a class="pb" href="#">( Как проходит наблюдение → )</a></div>
   <div class="v11 v11-1"><ol class="k1l" id="k1l"><li data-i="0" class=on><span class="k1t">Последний визит</span><div><span class="k1s">Лечение</span><b>Здоровье и&nbsp;функция</b><p>Проверяем прикус и&nbsp;работу сустава, объясняем, как ухаживать за&nbsp;результатом.</p></div></li><li data-i="1"><span class="k1t">Через месяц</span><div><span class="k1s">Наблюдение</span><b>Естественная эстетика</b><p>Контрольный осмотр: как&nbsp;прижились реставрации, удобно&nbsp;ли жевать и&nbsp;говорить.</p></div></li><li data-i="2"><span class="k1t">Каждые полгода</span><div><span class="k1s">Профилактика</span><b>Комфорт и&nbsp;уверенность</b><p>Профессиональная гигиена и&nbsp;осмотр. Напомним о&nbsp;визите заранее.</p></div></li><li data-i="3"><span class="k1t">Раз в&nbsp;год</span><div><span class="k1s">Годы спустя</span><b>Качество жизни</b><p>Снимки и&nbsp;сравнение с&nbsp;исходной точкой, план на&nbsp;следующий год.</p></div></li></ol>
 <div class="k1p" aria-hidden="true"><div class="k1ph"><div class="ph5i k1i">
 <div class="cb-top"><span class="cb-lg">Конников</span><span class="cb-av">АС</span></div>
@@ -1107,20 +1611,20 @@ html[data-s11="2"] .v11-2{display:block}
 <section class="ppx"><span class="pk">Лечение · что сделано</span><b>Здоровье и&nbsp;функция</b><ul><li>Сплинт-терапия, 6&nbsp;месяцев</li><li>Коррекция прикуса</li><li>Восемь керамических реставраций</li></ul></section>
 <section class="ppx"><span class="pk">Наблюдение · материалы и&nbsp;гарантия</span><b>Естественная эстетика</b><ul><li>Материал и&nbsp;оттенок каждой реставрации</li><li>Гарантия клиники по&nbsp;каждой работе</li><li>Фото улыбки после лечения</li></ul></section>
 <section class="ppx"><span class="pk">Профилактика · график осмотров</span><b>Комфорт и&nbsp;уверенность</b><ul class="ppd"><li><i>Декабрь 2026</i>Контрольный осмотр</li><li><i>Май 2027</i>Гигиена и&nbsp;осмотр</li><li><i>Ноябрь 2027</i>Годовой контроль, снимки</li></ul></section>
-<section class="ppx"><span class="pk">Годы спустя · исходная точка</span><b>Качество жизни</b><div class="ppi"><img src="assets/v22/ct_skull.jpg" alt=""><p>Снимки и&nbsp;цифровая модель до&nbsp;и&nbsp;после лечения. Через годы врач сравнит их&nbsp;с&nbsp;новыми.</p></div></section>
+<section class="ppx"><span class="pk">Годы спустя · исходная точка</span><b>Качество жизни</b><div class="ppi"><img src="assets/v8/nv6_4.jpeg" alt=""><p>Снимки и&nbsp;цифровая модель до&nbsp;и&nbsp;после лечения. Через годы врач сравнит их&nbsp;с&nbsp;новыми.</p></div></section>
 </div></div></div><div class="v11 v11-3"><div class="lfl"></div><figure class="lf"><span class="lfs"><i></i>Лечение</span><div class="lfi"><img src="assets/v63/L1.jpg" alt="" loading="lazy"></div><figcaption><b>Здоровье и&nbsp;функция</b><p>Проверяем прикус и&nbsp;работу сустава, объясняем, как ухаживать за&nbsp;результатом.</p></figcaption></figure><figure class="lf"><span class="lfs"><i></i>Наблюдение</span><div class="lfi"><img src="assets/v63/L2.jpg" alt="" loading="lazy"></div><figcaption><b>Естественная эстетика</b><p>Контрольный осмотр: как&nbsp;прижились реставрации, удобно&nbsp;ли жевать и&nbsp;говорить.</p></figcaption></figure><figure class="lf"><span class="lfs"><i></i>Профилактика</span><div class="lfi"><img src="assets/v63/L3.jpg" alt="" loading="lazy"></div><figcaption><b>Комфорт и&nbsp;уверенность</b><p>Профессиональная гигиена и&nbsp;осмотр. Напомним о&nbsp;визите заранее.</p></figcaption></figure><figure class="lf"><span class="lfs"><i></i>Годы спустя</span><div class="lfi"><img src="assets/v63/L4.jpg" alt="" loading="lazy"></div><figcaption><b>Качество жизни</b><p>Снимки и&nbsp;сравнение с&nbsp;исходной точкой, план на&nbsp;следующий год.</p></figcaption></figure></div><div class="vline"><div class="vtrack"><i id="vfill"></i></div><div class="vsteps"><div class="vs on" data-i="0"><span class="vd"></span><span class="vn">Лечение</span><b>Здоровье и&nbsp;функция</b></div><div class="vs on" data-i="1"><span class="vd"></span><span class="vn">Наблюдение</span><b>Естественная эстетика</b></div><div class="vs on" data-i="2"><span class="vd"></span><span class="vn">Профилактика</span><b>Комфорт и&nbsp;уверенность</b></div><div class="vs on" data-i="3"><span class="vd"></span><span class="vn">Годы спустя</span><b>Качество жизни</b></div></div></div>
 </div></div></section>
 <!-- 12 ЗАПИСЬ -->
-<section class="fband"><img src="assets/v22/F1.jpg" alt=""><div class="fsh"></div>
-  <div class="fbx"><span class="lbl">Первый шаг</span><a class="fill" href="#">( Записаться )</a></div>
-  <h2 class="fbh">Давайте начнём<br><em>с&nbsp;понимания</em></h2></section>
-<section class="fin12 f2"><div><span class="lbl">Запись на&nbsp;консультацию</span>
-<p>Расскажите, что&nbsp;вас&nbsp;беспокоит и&nbsp;каких изменений вы&nbsp;хотите достичь. Мы&nbsp;внимательно выслушаем, обсудим возможные решения и&nbsp;поможем определить первый шаг.</p>
-<span class="tel">+7 (499) 290-54-23</span></div>
+<section class="fband"><img src="assets/v77/f3.jpg" alt="" style="object-position:50% 60%"><div class="fsh"></div>
+  <h2 class="fbh">От&nbsp;глубокого понимания человека<br><em>к&nbsp;качеству жизни на&nbsp;долгие годы</em></h2></section>
+<section class="fin12 f2" id="contact"><div><span class="lbl">Контакты</span>
+<h2 class="h12">Начнём со&nbsp;знакомства.</h2>
+<p>Расскажите, что вас беспокоит и&nbsp;чего вы&nbsp;ждёте от&nbsp;лечения. Вместе определим первый шаг.</p>
+<span class="tel">+7 (499) 290-54-23</span>
+<div class="adr"><div><b>Земляной Вал, 52/16, с3</b><b>Лялин переулок, 14, с2</b></div><span>Москва · Пн–Сб 10:00–20:00, Вс&nbsp;выходной</span><a href="#">( Как добраться → )</a></div></div>
 <form class="ff" onsubmit="return false">
-<label><span>Что вас беспокоит?</span><textarea rows="2" placeholder="Например, щёлкает челюсть по&nbsp;утрам"></textarea></label>
-<label><span>Каких изменений хотите достичь?</span><textarea rows="2" placeholder="Своими словами"></textarea></label>
 <div class="f2c"><label><span>Имя</span><input></label><label><span>Телефон</span><input placeholder="+7"></label></div>
+<label><span>Комментарий <i>по&nbsp;желанию</i></span><textarea rows="3" placeholder="Например, щёлкает челюсть по&nbsp;утрам"></textarea></label>
 <button class="go">Записаться на&nbsp;консультацию →</button>
 <small>Ответим, подберём время и&nbsp;расскажем, как&nbsp;пройдёт первый визит</small></form></section>
 <footer class="ft3"><div class="fg">
@@ -1129,16 +1633,15 @@ html[data-s11="2"] .v11-2{display:block}
   <div><span class="fh">Направления</span><a>Гнатология</a><a>Ортопедия</a><a>Ортодонтия</a><a>Хирургия</a><a>Эндодонтия</a><a>Терапия</a></div>
   <div><span class="fh">Связаться</span><a class="ftel">+7 (499) 290-54-23</a><a class="fbtn">Записаться</a></div></div>
   <div class="fcp"><span>© 2026 Конников Dental Concept</span><span>Политика конфиденциальности</span><span>Имеются противопоказания, необходима консультация специалиста</span></div></footer>
-<div class="note">v63: после лечения</div>
+<div class="note">v89: выбор только 02 и акцент</div>
 
 <script>
 /* ---------- HERO: фильм-манифест, 3 героя ---------- */
 const SHOTS=[
- {src:'assets/v20/V1w.mp4', from:1.3, to:5.1, smile:2.3, a:['Лечим не&nbsp;только','последствия.'], b:['<em>Разбираемся</em>','<em>в&nbsp;причинах.</em>']},
- {img:'assets/v22/T1.jpg', pos:'60% 40%', dur:5.2, sm:1, a:['Каждый врач','видит своё.'], b:['<em>Вместе мы видим</em>','<em>вас целиком.</em>']},
- {src:'assets/v20/V2.mp4', from:1.3, to:5.1, smile:2.3, a:['Сохраняем то,'], b:['<em>что делает</em>','<em>вас собой.</em>']},
- {img:'assets/v22/D1.jpg', pos:'72% 50%', dur:5.2, a:['Доверие','начинается'], b:['<em>с&nbsp;понятного</em>','<em>ответа.</em>']},
- {src:'assets/v20/V3.mp4', from:1.3, to:5.1, smile:2.3, a:['Здоровье,','которое'], b:['<em>остаётся</em>','<em>с&nbsp;вами.</em>']}];
+ {src:'assets/v20/V1w.mp4', from:1.3, to:5.1, smile:2.3, a:['За&nbsp;каждым решением&nbsp;—'], b:['<em>понимание человека.</em>']},
+ {img:'assets/v22/C2.jpg', pos:'50% 35%', dur:5.2, a:['Один пациент.'], b:['<em>Одна стратегия лечения.</em>']},
+ {src:'assets/v20/V2.mp4', from:1.3, to:5.1, smile:2.3, a:['Сохраняем то,'], b:['<em>что делает вас собой.</em>']},
+ {src:'assets/v20/V3.mp4', from:1.3, to:5.1, smile:2.3, a:['Лечим сегодня.'], b:['<em>Думаем на&nbsp;годы вперёд.</em>']}];
 const STEPS=['Причины','Понимание','Человек'],SLOW=.7;
 const mf=document.getElementById('mf'),stepsEl=document.getElementById('steps'),vids=[vA,vB];
 STEPS.forEach((t,i)=>stepsEl.insertAdjacentHTML('beforeend',`<span><i></i>0${i+1} · ${t}</span>`));
@@ -1179,10 +1682,10 @@ addEventListener('scroll',wordsScroll,{passive:true});wordsScroll();
 
 /* ---------- 02 философия: шаги по прокрутке ---------- */
 const PH=[
- {t:'причины',pre:'Понять',c:'Ищем источник проблемы, а не&nbsp;только то, что болит сейчас.',img:'assets/v22/nv4_4_n.jpg',pos:'50% 50%',tg:'',cgi:1},
- {t:'взаимосвязи',pre:'Понять',c:'Смотрим, как связаны зубы, сустав, мышцы и&nbsp;осанка.',img:'assets/v22/nv5_1_n.jpg',pos:'62% 50%',tg:'',cgi:1},
+ {t:'причины',pre:'Понять',c:'Сначала спрашиваем, что вас беспокоит и&nbsp;как давно.',img:'assets/v22/nv4_4_n.jpg',pos:'50% 50%',tg:'',cgi:1},
+ {t:'взаимосвязи',pre:'Понять',c:'На&nbsp;осмотре врач оценивает состояние зубов, прикус, работу суставов и&nbsp;мышц.',img:'assets/v22/nv5_1_n.jpg',pos:'62% 50%',tg:'',cgi:1},
  {t:'человека',pre:'Понять',c:'Учитываем здоровье, внешность, образ жизни и&nbsp;ваши ожидания.',img:'assets/v22/A1.jpg',pos:'50% 30%',tg:''},
- {t:'лечить.',pre:'Только потом',c:'Решение о&nbsp;лечении принимаем, когда картина полная.',img:'assets/v22/D1.jpg',pos:'50% 50%',tg:'',dark:1}];
+ {t:'лечить.',pre:'Только потом',c:'Врач объясняет, что удалось выяснить и&nbsp;нужна&nbsp;ли дополнительная диагностика.',img:'assets/v22/D1.jpg',pos:'50% 50%',tg:'',dark:1}];
 const ttl=document.getElementById('ttl'),pre=document.getElementById('pre'),cap=document.getElementById('cap'),rail=document.getElementById('rail'),pics=document.getElementById('pics'),fin=document.getElementById('fin');
 PH.forEach((x,i)=>{ttl.insertAdjacentHTML('beforeend',`<i>${x.t}</i>`);rail.insertAdjacentHTML('beforeend',`<li><i><b></b></i>${['01 · Причины','02 · Взаимосвязи','03 · Человек','Решение'][i]}</li>`);
  pics.insertAdjacentHTML('beforeend',`<div class="pic${x.dark?' dark':''}${x.cgi?' cgi':''}"><img src="${x.img}" style="object-position:${x.pos}" alt=""><span class="tg" data-n="(0${i+1})">${x.tg}</span></div>`)});
@@ -1230,7 +1733,7 @@ PAL.forEach(([n,v,sw],i)=>{const b=document.createElement('button');b.innerHTML=
 const qp=new URLSearchParams(location.search).get('pal');if(qp)pw.querySelectorAll('button')[+qp].click();
 </script>
 
-<div class="cmp" id="cmp">Сравнить<button data-v="0">v61</button><button data-v="1" class="on">v62</button><i class="sep"></i>Девушка<button data-w="1" class="on">1</button><button data-w="2">2</button><button data-w="3">3</button><i class="sep"></i>После лечения<button data-s="1" class="on">1</button><button data-s="2">2</button><button data-s="3">3</button></div>
+<div class="cmp" id="cmp"><span hidden>Сравнить<button data-v="0">v61</button><button data-v="1" class="on">v62</button><i class="sep"></i>Девушка<button data-w="1" class="on">1</button><button data-w="2">2</button><button data-w="3">3</button><i class="sep"></i>Подход<button data-a="1">1</button><button data-a="2" class="on">2</button><button data-a="3">3</button><i class="sep"></i>После лечения<button data-s="1">1</button><button data-s="2">2</button><button data-s="3" class="on">3</button></span>02<button data-es="o">Орбиты</button><button data-es="p">Портрет</button><button data-es="t">Текст</button><span hidden><i class="sep"></i>08<button data-j="s" class="on">Стопка</button><button data-j="n">Этапы</button><i class="sep"></i>06<button data-ind="a" class="on">Фото</button><button data-ind="b">Без фото</button><i class="sep"></i>Подход<button data-ap2="6">Список</button><button data-ap2="2">Шторки</button><button data-ap2="4">Линия</button><button data-ap2="5">Вокруг человека</button></span><i class="sep"></i>Акцент<button data-ac="y"><i style="background:#F2D46E"></i>Жёлтый</button><button data-ac="b" class="on"><i style="background:#243D92"></i>Синий</button><button data-ac="m"><i style="background:#A3DCC6"></i>Мятный</button></div>
 <script>
 /* v61: сравнение и проявления */
 (()=>{const H=document.documentElement,c=document.getElementById('cmp');
@@ -1249,7 +1752,7 @@ const qp=new URLSearchParams(location.search).get('pal');if(qp)pw.querySelectorA
 /* v63: «После лечения» */
 (()=>{const H=document.documentElement,c=document.getElementById('cmp');const SB=[...c.querySelectorAll('button[data-s]')];
  const setS=v=>{H.dataset.s11=v;SB.forEach(b=>b.classList.toggle('on',b.dataset.s===v));const u=new URL(location);u.searchParams.set('s11',v);history.replaceState(null,'',u)};
- SB.forEach(b=>b.onclick=()=>setS(b.dataset.s));setS(new URLSearchParams(location.search).get('s11')||'1');
+ SB.forEach(b=>b.onclick=()=>setS(b.dataset.s));setS(new URLSearchParams(location.search).get('s11')||'3');
  const PH=[["сегодня", "Чт, 20 ноября", "в&nbsp;11:30", "Завершение лечения · Олег Конников", "Лечение", "Дальше: контрольный осмотр через месяц"], ["через месяц", "Сб, 20 декабря", "в&nbsp;12:00", "Контрольный осмотр · Олег Конников", "Наблюдение", "Дальше: гигиена через полгода"], ["через полгода", "Ср, 20 мая", "в&nbsp;10:30", "Гигиена и осмотр · гигиенист", "Профилактика", "Дальше: годовой контроль"], ["через год", "Пт, 20 ноября", "в&nbsp;11:00", "Годовой контроль и снимки · Олег Конников", "Годы спустя", "Сравним со&nbsp;снимками до&nbsp;лечения"]];const L=[...document.querySelectorAll('#k1l li')],ph=document.querySelector('.k1i'),$=id=>document.getElementById(id),PR=[...document.querySelectorAll('.k1pr i')];
  let i=0,t=null,hov=false;
  function go(k){if(k===i&&L[k].classList.contains('on'))return;i=k;L.forEach((l,n)=>l.classList.toggle('on',n===k));ph.classList.add('sw');
@@ -1261,6 +1764,72 @@ const qp=new URLSearchParams(location.search).get('pal');if(qp)pw.querySelectorA
  SB.forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{document.querySelectorAll('.v11-2 .pp,.v11-3').forEach(x=>{const r=x.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)x.classList.add('in')})},50)));
 })();
 </script>
+
+<script>
+/* v64: «Наш подход» */
+(()=>{const H=document.documentElement,c=document.getElementById('cmp');const AB=[...c.querySelectorAll('button[data-a]')];
+ const show=()=>document.querySelectorAll('.apv').forEach(x=>{const r=x.getBoundingClientRect();if(r.top<innerHeight*.85&&r.bottom>0)x.classList.add('in')});
+ const setA=v=>{H.dataset.ap=v;AB.forEach(b=>b.classList.toggle('on',b.dataset.a===v));const u=new URL(location);u.searchParams.set('ap',v);history.replaceState(null,'',u);setTimeout(show,30)};
+ AB.forEach(b=>b.onclick=()=>setA(b.dataset.a));setA(new URLSearchParams(location.search).get('ap')||'2');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
+ document.querySelectorAll('.apv').forEach(x=>io.observe(x));
+ /* 1: кадр за курсором */
+ const v1=document.querySelector('.apv1'),f=document.getElementById('a1f'),FI=[...f.children];let tx=0,ty=0,x=0,y=0,raf=0;
+ const loop=()=>{x+=(tx-x)*.14;y+=(ty-y)*.14;f.style.transform=`translate3d(${x}px,${y}px,0) rotate(${(ty-y)*-.015}deg)`;raf=Math.abs(tx-x)+Math.abs(ty-y)>.3?requestAnimationFrame(loop):0};
+ if(matchMedia('(pointer:fine)').matches){
+  v1.addEventListener('pointermove',e=>{const r=v1.getBoundingClientRect();tx=0;ty=e.clientY-r.top-150;if(!f.classList.contains('on')){x=tx;y=ty}if(!raf)raf=requestAnimationFrame(loop)});
+  document.querySelectorAll('#a1 a').forEach(a=>a.addEventListener('pointerenter',()=>{f.classList.add('on');FI.forEach((m,k)=>m.classList.toggle('on',k===+a.dataset.i))}));
+  document.getElementById('a1').addEventListener('pointerleave',()=>f.classList.remove('on'))}
+ /* 2: шторки */
+ const P2=[...document.querySelectorAll('.a2p')];let i2=0,hov=false;const g2=k=>{i2=k;P2.forEach((p,n)=>p.classList.toggle('on',n===k))};
+ P2.forEach((p,n)=>p.addEventListener('pointerenter',()=>{hov=true;g2(n)}));document.getElementById('a2').addEventListener('pointerleave',()=>hov=false);
+ setInterval(()=>{if(hov||H.dataset.ap!=='2')return;const r=P2[0].parentNode.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)g2((i2+1)%4)},5000);
+ /* 3: сцена по прокрутке */
+ const a3=document.getElementById('a3'),I3=[...document.querySelectorAll('#a3p img')],L3=[...document.querySelectorAll('#a3l li')],C3=document.getElementById('a3c');let i3=-1;
+ const g3=k=>{if(k===i3)return;I3.forEach((m,n)=>{m.classList.toggle('was',n<k);m.classList.toggle('on',n===k)});L3.forEach((l,n)=>l.classList.toggle('on',n===k));C3.textContent='(0'+(k+1)+')';i3=k};
+ const sc=()=>{if(H.dataset.ap!=='3')return;const r=a3.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-innerHeight)));g3(Math.floor(p*4))};
+ addEventListener('scroll',sc,{passive:true});g3(0);
+})();
+</script>
+
+<script>
+/* v65: акцентные цвета */
+(()=>{const A={y:['#F2D46E','#1c1b19','#8C6A0F'],b:['#243D92','#ffffff','#243D92'],m:['#A3DCC6','#14302a','#2B7A62']};
+ const B=[...document.querySelectorAll('#cmp button[data-ac]')],S=document.documentElement.style;
+ const set=k=>{const [c,ci,ct]=A[k];S.setProperty('--ac',c);S.setProperty('--aci',ci);S.setProperty('--acT',ct);
+  B.forEach(b=>b.classList.toggle('on',b.dataset.ac===k));const u=new URL(location);u.searchParams.set('ac',k);history.replaceState(null,'',u)};
+ B.forEach(b=>b.onclick=()=>set(b.dataset.ac));const q=new URLSearchParams(location.search).get('ac');set(A[q]?q:'b');})();
+</script>
+
+<script>
+/* v67: 02 и 03 */
+(()=>{const H=document.documentElement,c=document.getElementById('cmp'),q=new URLSearchParams(location.search);
+ const sw=(attr,key,def,cb)=>{const B=[...c.querySelectorAll('button[data-'+attr+']')];const set=v=>{H.dataset[key]=v;B.forEach(b=>b.classList.toggle('on',b.dataset[attr.replace(/-./g,m=>m[1].toUpperCase())]===v));const u=new URL(location);u.searchParams.set(key,v);history.replaceState(null,'',u);cb&&cb()};B.forEach(b=>b.addEventListener('click',()=>set(b.getAttribute('data-'+attr))));set(q.get(key)||def)};
+ const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+ const prog=el=>{const r=el.getBoundingClientRect();return cl(-r.top/(r.height-innerHeight))};
+ /* 02: орбиты и портрет */
+ const abo=document.getElementById('abo'),abr=document.getElementById('abr'),MD=[...abo.querySelectorAll('.md')];
+ const und=document.getElementById('und');
+ const seen=e=>{if(e.classList.contains('in'))return;const r=e.getBoundingClientRect();if(r.height&&r.top<innerHeight*.8&&r.bottom>0)e.classList.add('in')};
+ const MO=[{rx:190,ry:52,rot:-10},{rx:160,ry:36,rot:-18}];let th=0,last=performance.now();
+ (function spin(n){const dt=n-last;last=n;seen(abo);seen(abr);seen(und);if(H.dataset.es==='o'){if(!RM)th+=dt*.012;const sx=260/400;
+  MD.forEach(d=>{const o=MO[+d.dataset.o],a=(+d.dataset.a+th)*Math.PI/180,r=o.rot*Math.PI/180,x=o.rx*Math.cos(a),y=o.ry*Math.sin(a);
+   d.style.transform=`translate(${-10+(200+x*Math.cos(r)-y*Math.sin(r))*sx}px,${110+(100+x*Math.sin(r)+y*Math.cos(r))*sx}px)`;d.style.zIndex=Math.sin(a)<0?1:4})}
+  requestAnimationFrame(spin)})(performance.now());
+ /* линия */
+ const al=document.getElementById('al'),alt=document.getElementById('alt'),LS=[...alt.querySelectorAll('.ls')];
+ function alScroll(){if(H.dataset.ap!=='4')return;const p=prog(al),max=alt.scrollWidth-innerWidth;alt.style.transform=`translateX(${-p*max}px)`;
+  alt.style.setProperty('--lf',p);const k=Math.min(3,Math.floor(p*4+.15));LS.forEach((l,n)=>{l.classList.toggle('on',n===k);l.classList.toggle('was',n<k)})}
+ /* вокруг человека */
+ const aa=document.getElementById('aa'),AC=[...aa.querySelectorAll('.ac')],dot=document.getElementById('aadot'),TG=[200,340,160,20];let ang=200,tg=200;
+ function aaScroll(){if(H.dataset.ap!=='5')return;const p=prog(aa),k=Math.min(3,Math.floor(p*4));AC.forEach((x,n)=>x.classList.toggle('on',n===k));tg=TG[k]}
+ (function dl(){if(H.dataset.ap==='5'){let d=((tg-ang+540)%360)-180;ang+=d*.08;const z=aa.querySelector('.aaz'),W=z.clientWidth,sy=aa.querySelector('.aao').clientHeight/400,a=ang*Math.PI/180,r=-8*Math.PI/180,x=580*Math.cos(a),y=160*Math.sin(a);
+  dot.style.transform=`translate(${(600+x*Math.cos(r)-y*Math.sin(r))*W/1200}px,${(200+x*Math.sin(r)+y*Math.cos(r))*sy}px)`;dot.style.zIndex=Math.sin(a)<0?1:6}requestAnimationFrame(dl)})();
+ const all=()=>{alScroll();aaScroll()};addEventListener('scroll',all,{passive:true});addEventListener('resize',all);
+ sw('es','es','p',all);sw('ind','ind','a');sw('j','j','s');
+ (()=>{const N=[...document.querySelectorAll('.jn')],P=[...document.querySelectorAll('.jp')];N.forEach((b,k)=>b.addEventListener('click',()=>{N.forEach((x,n)=>x.classList.toggle('on',n===k));P.forEach((x,n)=>x.classList.toggle('on',n===k))}))})();sw('ap2','ap','2',all);
+})();
+</script>
 <div class="acsw" id="acsw">Акцент</div>
 <script>
 /* переключатель акцента */
@@ -1268,7 +1837,7 @@ const AC=[['Синий стратегии','#243D92','#ffffff','ink'],['Лайм
 const sw=document.getElementById('acsw');
 AC.forEach(([n,c,c2,hr],i)=>{const b=document.createElement('button');b.innerHTML=`<i style="background:${c}"></i>${n}`;if(!i)b.classList.add('on');
  b.onclick=()=>{document.documentElement.style.setProperty('--ac',c);document.documentElement.style.setProperty('--aci',c2);document.querySelectorAll('.pic.cgi img').forEach(m=>m.src=m.src.replace(/_(lime|teal|blue|ink)\.jpg/,'_'+hr+'.jpg'));[...sw.querySelectorAll('button')].forEach(x=>x.classList.toggle('on',x===b))};sw.appendChild(b)});
-const q=new URLSearchParams(location.search).get('ac');if(q)sw.querySelectorAll('button')[+q].click();
+const q=new URLSearchParams(location.search).get('ac0');if(q)sw.querySelectorAll('button')[+q].click();
 
 /* ---------- 08 направления ---------- */
 /* ---------- 06 случаи: один за раз ---------- */
@@ -1281,10 +1850,7 @@ T.forEach((t,i)=>t.addEventListener('click',()=>set(i)));$('cprev').onclick=()=>
 function bai(d){$('ba').querySelector('.bb').style.backgroundImage=`url(${d.ba[0]})`;$('ba').querySelector('.baf').style.backgroundImage=`url(${d.ba[1]})`}bai(D[0]);
 const ba=$('ba'),r=ba.querySelector('input');const f=()=>ba.style.setProperty('--p',r.value+'%');r.addEventListener('input',f);f();})();
 /* ---------- 10 клиника: листается сама, клик переключает ---------- */
-(()=>{const T=[...document.querySelectorAll('#ctabs .ct')],I=[...document.querySelectorAll('#cimg img')];let i=0,t;
-function go(n){i=n;T.forEach((x,k)=>{x.classList.remove('on');x.classList.toggle('done',k<n);void x.offsetWidth});T[n].classList.add('on');I.forEach((m,k)=>m.classList.toggle('on',k===n));clearTimeout(t);t=setTimeout(()=>go((i+1)%T.length),6000)}
-T.forEach((x,k)=>x.addEventListener('click',()=>go(k)));
-new IntersectionObserver(es=>{if(es[0].isIntersecting){go(0);}else clearTimeout(t)},{threshold:.4}).observe(document.getElementById('cimg'));})();
+
 
 /* ---------- 03: фокус камеры + карточка ---------- */
 (()=>{const IW=1760,IH=2352;
@@ -1311,6 +1877,10 @@ document.querySelectorAll('a').forEach(a=>{const t=a.textContent.trim();if(!t.st
  if(a.closest('.hero,.s4,.fin12,.fband'))a.classList.add('dk');a.innerHTML=a.innerHTML.replace('→','<span class="ar">→</span>')});
 
 /* ---------- 07 команда: лента ---------- */
+(()=>{const L=document.getElementById('tl'),A=[...document.querySelectorAll('.tar')];if(!L)return;
+const up=()=>{A[0].classList.toggle('off',L.scrollLeft<4);A[1].classList.toggle('off',L.scrollLeft>L.scrollWidth-L.clientWidth-4)};
+A.forEach(b=>b.addEventListener('click',()=>{const w=L.querySelector('.tc:not(.to)').offsetWidth+16;L.scrollBy({left:w*+b.dataset.d,behavior:'smooth'})}));
+L.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()})();
 (()=>{const L=document.getElementById('tl');if(!L)return;const st=()=>316;
 
 let d=false,x0=0,s0=0,mv=0;L.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;d=true;mv=0;x0=e.clientX;s0=L.scrollLeft;L.style.scrollSnapType='none';L.style.cursor='grabbing'});
